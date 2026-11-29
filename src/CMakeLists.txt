@@ -383,6 +383,7 @@ target_link_libraries(
         KPim6::AkonadiWidgets
         KPim6::MailImporter
         KPim6::MessageCore
+        KPim6::Libkleo
         KPim6::TemplateParser
         KPim6::MessageList
         KF6::Mime
