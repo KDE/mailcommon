@@ -679,7 +679,11 @@ if(BUILD_DESIGNERPLUGIN)
 endif()
 
 ecm_qt_install_logging_categories(EXPORT MAILCOMMON FILE mailcommon.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6MailCommon mailcommon.qdocconf)
+ecm_generate_qdoc(KPim6MailCommon mailcommon.qdocconf
+    HEADERS
+        ${MAILCOMMON_INCLUDES_FILES}
+        mailcommon_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6MailCommon
     PACKAGE_NAME "KPim6MailCommon"
