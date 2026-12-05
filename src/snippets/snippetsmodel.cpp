@@ -17,6 +17,7 @@
 #include <QIODevice>
 #include <QMimeData>
 #include <QStringList>
+#include <kconfig_version.h>
 
 using namespace MailCommon;
 
@@ -786,7 +787,11 @@ void SnippetsModel::save(const QString &filename)
             counter++;
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 #include "moc_snippetsmodel.cpp"

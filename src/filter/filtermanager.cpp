@@ -16,6 +16,7 @@
 #include <Akonadi/TagFetchJob>
 #include <Akonadi/TagFetchScope>
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QTimer>
 
@@ -68,7 +69,11 @@ void FilterManager::FilterManagerPrivate::writeConfig(bool withSync) const
     KConfigGroup group = config->group("General");
 
     if (withSync) {
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 }
 

@@ -28,6 +28,7 @@ using MailCommon::FilterImporterExporter;
 #include <Akonadi/ItemFetchJob>
 
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <KIconButton>
 #include <KIconLoader>
@@ -471,7 +472,11 @@ void KMFilterDialog::slotSaveSize()
     mFilterList->slotAccepted();
     KConfigGroup myGroup(KSharedConfig::openStateConfig(), QStringLiteral("Geometry"));
     myGroup.writeEntry("filterDialogSize", size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    myGroup.syncNow();
+#else
     myGroup.sync();
+#endif
 }
 
 void KMFilterDialog::slotFilterSelected(MailFilter *aFilter)

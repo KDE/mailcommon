@@ -27,6 +27,7 @@
 #include <QFileDialog>
 #include <QPointer>
 #include <QRegularExpression>
+#include <kconfig_version.h>
 
 using namespace MailCommon;
 
@@ -62,7 +63,11 @@ QList<MailFilter *> FilterImporterExporter::readFiltersFromConfig(const KSharedC
         // Now, write out the new stuff:
         FilterImporterExporter::writeFiltersToConfig(filters, mailFilterAgentConfig);
         KConfigGroup generalConfigGroup = mailFilterAgentConfig->group("General");
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        generalConfigGroup.syncNow();
+#else
         generalConfigGroup.sync();
+#endif
     }
     return filters;
 }
@@ -90,7 +95,11 @@ void FilterImporterExporter::writeFiltersToConfig(const QList<MailFilter *> &fil
     KConfigGroup group = config->group("General");
     group.writeEntry("filters", i);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 class Q_DECL_HIDDEN FilterImporterExporter::FilterImporterExporterPrivate
