@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2020-01-01 12:34+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -1004,7 +1004,7 @@ msgstr "Gmaili filter %1"
 msgid "Procmail filter %1"
 msgstr "Procmaili filter %1"
 
-#: filter/filterimporterexporter.cpp:112
+#: filter/filterimporterexporter.cpp:121
 #, kde-format
 msgid ""
 "The following filters have not been saved because they were invalid (e.g. "
@@ -1013,57 +1013,57 @@ msgstr ""
 "Järgmisi filtreid ei olnud võimalik salvestada, sest nad olid vigased "
 "(näiteks ei sisaldanud toimingut või otsingureeglit)."
 
-#: filter/filterimporterexporter.cpp:138
+#: filter/filterimporterexporter.cpp:147
 #, fuzzy, kde-format
 #| msgid "Import KMail Filters"
 msgctxt "@title:window"
 msgid "Import KMail Filters"
 msgstr "KMaili filtrite import"
 
-#: filter/filterimporterexporter.cpp:146
+#: filter/filterimporterexporter.cpp:155
 #, fuzzy, kde-format
 #| msgid "Import Evolution Filters"
 msgctxt "@title:window"
 msgid "Import Evolution Filters"
 msgstr "Evolutioni filtrite import"
 
-#: filter/filterimporterexporter.cpp:150
+#: filter/filterimporterexporter.cpp:159
 #, fuzzy, kde-format
 #| msgid "Import Sylpheed Filters"
 msgctxt "@title:window"
 msgid "Import Sylpheed Filters"
 msgstr "Sylpheedi filtrite import"
 
-#: filter/filterimporterexporter.cpp:154
+#: filter/filterimporterexporter.cpp:163
 #, fuzzy, kde-format
 #| msgid "Import Procmail Filters"
 msgctxt "@title:window"
 msgid "Import Procmail Filters"
 msgstr "Procmaili filtrite import"
 
-#: filter/filterimporterexporter.cpp:158
+#: filter/filterimporterexporter.cpp:167
 #, fuzzy, kde-format
 #| msgid "Import Balsa Filters"
 msgctxt "@title:window"
 msgid "Import Balsa Filters"
 msgstr "Balsa filtrite import"
 
-#: filter/filterimporterexporter.cpp:162
+#: filter/filterimporterexporter.cpp:171
 #, fuzzy, kde-format
 #| msgid "Import Claws Mail Filters"
 msgctxt "@title:window"
 msgid "Import Claws Mail Filters"
 msgstr "Claws Maili filtrite import"
 
-#: filter/filterimporterexporter.cpp:166
+#: filter/filterimporterexporter.cpp:175
 #, fuzzy, kde-format
 #| msgid "Import Gmail Filters"
 msgctxt "@title:window"
 msgid "Import Gmail Filters"
 msgstr "GMaili filtrite import"
 
-#: filter/filterimporterexporter.cpp:180 filter/filterimporterexporter.cpp:216
-#: filter/filterimporterexporter.cpp:236
+#: filter/filterimporterexporter.cpp:189 filter/filterimporterexporter.cpp:225
+#: filter/filterimporterexporter.cpp:245
 #, kde-format
 msgid ""
 "The selected file is not readable. Your file access permissions might be "
@@ -1071,7 +1071,7 @@ msgid ""
 msgstr ""
 "Valitud fail ei ole loetav. Võimalik, et sinu failiõigused ei ole piisavad."
 
-#: filter/filterimporterexporter.cpp:316
+#: filter/filterimporterexporter.cpp:325
 #, fuzzy, kde-format
 #| msgid "Export Filters"
 msgctxt "@title:window"
@@ -1139,160 +1139,160 @@ msgstr "Konto nimi"
 msgid "Type"
 msgstr "Tüüp"
 
-#: filter/kmfilterdialog.cpp:72
+#: filter/kmfilterdialog.cpp:73
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Rules"
 msgstr "Filtri reeglid"
 
-#: filter/kmfilterdialog.cpp:90
+#: filter/kmfilterdialog.cpp:91
 #, fuzzy, kde-format
 #| msgid "Import..."
 msgid "Import…"
 msgstr "Impordi..."
 
-#: filter/kmfilterdialog.cpp:92
+#: filter/kmfilterdialog.cpp:93
 #, fuzzy, kde-format
 #| msgid "Export..."
 msgid "Export…"
 msgstr "Ekspordi..."
 
-#: filter/kmfilterdialog.cpp:94
+#: filter/kmfilterdialog.cpp:95
 #, fuzzy, kde-format
 #| msgid "Convert to..."
 msgid "Convert to…"
 msgstr "Teisenda..."
 
-#: filter/kmfilterdialog.cpp:98
+#: filter/kmfilterdialog.cpp:99
 #, fuzzy, kde-format
 #| msgid "KMail filters"
 msgctxt "@action"
 msgid "KMail filters"
 msgstr "KMaili filtrid"
 
-#: filter/kmfilterdialog.cpp:102
+#: filter/kmfilterdialog.cpp:103
 #, fuzzy, kde-format
 #| msgid "Thunderbird filters"
 msgctxt "@action"
 msgid "Thunderbird filters"
 msgstr "Thunderbirdi filtrid"
 
-#: filter/kmfilterdialog.cpp:106
+#: filter/kmfilterdialog.cpp:107
 #, fuzzy, kde-format
 #| msgid "Evolution filters"
 msgctxt "@action"
 msgid "Evolution filters"
 msgstr "Evolutioni filtrid"
 
-#: filter/kmfilterdialog.cpp:110
+#: filter/kmfilterdialog.cpp:111
 #, fuzzy, kde-format
 #| msgid "Sylpheed filters"
 msgctxt "@action"
 msgid "Sylpheed filters"
 msgstr "Sylpheedi filtrid"
 
-#: filter/kmfilterdialog.cpp:114
+#: filter/kmfilterdialog.cpp:115
 #, fuzzy, kde-format
 #| msgid "Procmail filters"
 msgctxt "@action"
 msgid "Procmail filters"
 msgstr "Procmaili filtrid"
 
-#: filter/kmfilterdialog.cpp:118
+#: filter/kmfilterdialog.cpp:119
 #, fuzzy, kde-format
 #| msgid "Balsa filters"
 msgctxt "@action"
 msgid "Balsa filters"
 msgstr "Balsa filtrid"
 
-#: filter/kmfilterdialog.cpp:122
+#: filter/kmfilterdialog.cpp:123
 #, fuzzy, kde-format
 #| msgid "Claws Mail filters"
 msgctxt "@action"
 msgid "Claws Mail filters"
 msgstr "Claws Maili filtrid"
 
-#: filter/kmfilterdialog.cpp:126
+#: filter/kmfilterdialog.cpp:127
 #, fuzzy, kde-format
 #| msgid "Icedove Mail filters"
 msgctxt "@action"
 msgid "Icedove Mail filters"
 msgstr "Icedove'i filtrid"
 
-#: filter/kmfilterdialog.cpp:132
+#: filter/kmfilterdialog.cpp:133
 #, fuzzy, kde-format
 #| msgid "Gmail filters"
 msgctxt "@action"
 msgid "Gmail filters"
 msgstr "Gmaili filtrid"
 
-#: filter/kmfilterdialog.cpp:140
+#: filter/kmfilterdialog.cpp:141
 #, fuzzy, kde-format
 #| msgid "Sieve script"
 msgctxt "@action"
 msgid "Sieve script"
 msgstr "Sieve skript"
 
-#: filter/kmfilterdialog.cpp:162
+#: filter/kmfilterdialog.cpp:163
 #, kde-format
 msgid "Available Filters"
 msgstr "Kehtivad filtrid"
 
-#: filter/kmfilterdialog.cpp:168
+#: filter/kmfilterdialog.cpp:169
 #, kde-format
 msgctxt "General mail filter settings."
 msgid "General"
 msgstr "Üldine"
 
-#: filter/kmfilterdialog.cpp:172
+#: filter/kmfilterdialog.cpp:173
 #, kde-format
 msgctxt "Advanced mail filter settings."
 msgid "Advanced"
 msgstr "Muu"
 
-#: filter/kmfilterdialog.cpp:182
+#: filter/kmfilterdialog.cpp:183
 #, fuzzy, kde-format
 #| msgid "Filter Actions"
 msgctxt "@label:textbox"
 msgid "Filter actions:"
 msgstr "Filtri toimingud"
 
-#: filter/kmfilterdialog.cpp:193
+#: filter/kmfilterdialog.cpp:194
 #, fuzzy, kde-format
 #| msgid "Apply this filter to incoming messages:"
 msgctxt "@option:check"
 msgid "Apply this filter to incoming messages:"
 msgstr "Filter rakendatakse sisenevatele kirjadele:"
 
-#: filter/kmfilterdialog.cpp:203
+#: filter/kmfilterdialog.cpp:204
 #, fuzzy, kde-format
 #| msgid "from all accounts"
 msgctxt "@option:radio"
 msgid "From all accounts"
 msgstr "kõigis kontodes"
 
-#: filter/kmfilterdialog.cpp:207
+#: filter/kmfilterdialog.cpp:208
 #, fuzzy, kde-format
 #| msgid "from all but online IMAP accounts"
 msgctxt "@option:radio"
 msgid "From all but online IMAP accounts"
 msgstr "kõigis kontodes, välja arvatud IMAP kontod"
 
-#: filter/kmfilterdialog.cpp:211
+#: filter/kmfilterdialog.cpp:212
 #, fuzzy, kde-format
 #| msgid "from checked accounts only"
 msgctxt "@option:radio"
 msgid "From selected accounts only"
 msgstr "ainult märgitud kontodes"
 
-#: filter/kmfilterdialog.cpp:219
+#: filter/kmfilterdialog.cpp:220
 #, fuzzy, kde-format
 #| msgid "Apply this filter to &sent messages"
 msgctxt "@option:check"
 msgid "Apply this filter to &sent messages"
 msgstr "Filter rakendatakse &saadetud kirjadele"
 
-#: filter/kmfilterdialog.cpp:221
+#: filter/kmfilterdialog.cpp:222
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>after</b> the message is sent and it will "
@@ -1304,14 +1304,14 @@ msgstr ""
 "kirja kohalikku koopiat.</p><p>Kui on vajalik muuta ka saaja koopiat, siis "
 "tuleb valida \"Filtri rakendamine <b>enne</b> kirjade saatmist\".</p>"
 
-#: filter/kmfilterdialog.cpp:227
+#: filter/kmfilterdialog.cpp:228
 #, fuzzy, kde-format
 #| msgid "Apply this filter &before sending messages"
 msgctxt "@option:check"
 msgid "Apply this filter &before sending messages"
 msgstr "Filter rakendatakse &enne kirjade saatmist"
 
-#: filter/kmfilterdialog.cpp:229
+#: filter/kmfilterdialog.cpp:230
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>before</b> the message is sent and it "
@@ -1322,21 +1322,21 @@ msgstr ""
 "kohalikku kui ka saadetud koopiat.</p><p>See on vajalik juhul, kui muuta "
 "tuleb ka saaja koopiat.</p>"
 
-#: filter/kmfilterdialog.cpp:234
+#: filter/kmfilterdialog.cpp:235
 #, fuzzy, kde-format
 #| msgid "Apply this filter on manual &filtering"
 msgctxt "@option:check"
 msgid "Apply this filter on manual &filtering"
 msgstr "&Filter rakendatakse käsitsi filtreerimisel"
 
-#: filter/kmfilterdialog.cpp:237
+#: filter/kmfilterdialog.cpp:238
 #, fuzzy, kde-format
 #| msgid "Apply this filter on inbound emails in all folders"
 msgctxt "@option:check"
 msgid "Apply this filter on inbound emails in all folders"
 msgstr "Filter rakendatakse kõigi kaustade saabuvatele kirjadele"
 
-#: filter/kmfilterdialog.cpp:239
+#: filter/kmfilterdialog.cpp:240
 #, kde-format
 msgid ""
 "<p>The filter will be applied on inbound emails from all folders belonging "
@@ -1349,65 +1349,65 @@ msgstr ""
 "kontode puhul, kus uued kirjad on juba serveripoolsete filtrite tegevusel "
 "tulemusel liigutatud mõnda teise kausta.</p>"
 
-#: filter/kmfilterdialog.cpp:245
+#: filter/kmfilterdialog.cpp:246
 #, fuzzy, kde-format
 #| msgid "If this filter &matches, stop processing here"
 msgctxt "@option:check"
 msgid "If this filter &matches, stop processing here"
 msgstr "K&ui filter sobib, peatatakse filtrite läbimine"
 
-#: filter/kmfilterdialog.cpp:248
+#: filter/kmfilterdialog.cpp:249
 #, fuzzy, kde-format
 #| msgid "Add this filter to the Apply Filter menu"
 msgctxt "@option:check"
 msgid "Add this filter to the Apply Filter menu"
 msgstr "Filter lisatakse menüüsse 'Rakenda filtritoimingud'"
 
-#: filter/kmfilterdialog.cpp:266
+#: filter/kmfilterdialog.cpp:267
 #, fuzzy, kde-format
 #| msgid "Additionally add this filter to the toolbar"
 msgctxt "@option:check"
 msgid "Additionally add this filter to the toolbar"
 msgstr "Filter lisatakse ka tööriistaribale"
 
-#: filter/kmfilterdialog.cpp:273
+#: filter/kmfilterdialog.cpp:274
 #, kde-format
 msgid "Shortcut:"
 msgstr "Kiirklahv:"
 
-#: filter/kmfilterdialog.cpp:279
+#: filter/kmfilterdialog.cpp:280
 #, kde-format
 msgid "Icon for this filter:"
 msgstr "Selle filtri ikoon:"
 
-#: filter/kmfilterdialog.cpp:287
+#: filter/kmfilterdialog.cpp:288
 #, fuzzy, kde-format
 #| msgid "Run selected filter(s) on: "
 msgctxt "@label:textbox"
 msgid "Run selected filter(s) on: "
 msgstr "Valitud filtri(te) käivitamine: "
 
-#: filter/kmfilterdialog.cpp:293
+#: filter/kmfilterdialog.cpp:294
 #, fuzzy, kde-format
 #| msgid "Run Now"
 msgctxt "@action:button"
 msgid "Run Now"
 msgstr "Käivita kohe"
 
-#: filter/kmfilterdialog.cpp:420
+#: filter/kmfilterdialog.cpp:421
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply this filter since there are no folders selected."
 msgstr "Filtrit ei saa rakendada, sest ühtegi kausta pole valitud."
 
-#: filter/kmfilterdialog.cpp:421
+#: filter/kmfilterdialog.cpp:422
 #, fuzzy, kde-format
 #| msgid "No folder selected."
 msgctxt "@title:window"
 msgid "No folder selected."
 msgstr "Kaust on valimata."
 
-#: filter/kmfilterdialog.cpp:428
+#: filter/kmfilterdialog.cpp:429
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1417,43 +1417,43 @@ msgstr ""
 "Mõned filtrid on muudetud, aga mitte veel salvestatud. Filtrid tuleb "
 "salvestada, enne kui neid saab rakendada."
 
-#: filter/kmfilterdialog.cpp:430 filter/kmfilterdialog.cpp:712
+#: filter/kmfilterdialog.cpp:431 filter/kmfilterdialog.cpp:717
 #, fuzzy, kde-format
 #| msgid "Filters changed."
 msgctxt "@title:window"
 msgid "Filters changed."
 msgstr "Filtreid on muudetud."
 
-#: filter/kmfilterdialog.cpp:437
+#: filter/kmfilterdialog.cpp:438
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply a filter since there are no filters currently selected."
 msgstr "Filtrit ei saa rakendada, sest ühtegi filtrit pole valitud."
 
-#: filter/kmfilterdialog.cpp:438
+#: filter/kmfilterdialog.cpp:439
 #, fuzzy, kde-format
 #| msgid "No filters selected."
 msgctxt "@title:window"
 msgid "No filters selected."
 msgstr "Filter on valimata."
 
-#: filter/kmfilterdialog.cpp:662
+#: filter/kmfilterdialog.cpp:667
 #, kde-format
 msgid "No filter was imported."
 msgstr "Ühtegi filtrit ei imporditud."
 
-#: filter/kmfilterdialog.cpp:673
+#: filter/kmfilterdialog.cpp:678
 #, kde-format
 msgid "Filters which were imported:"
 msgstr "Imporditud filtrid:"
 
-#: filter/kmfilterdialog.cpp:685
+#: filter/kmfilterdialog.cpp:690
 #, fuzzy, kde-format
 #| msgid "Any filter found."
 msgid "No filter found."
 msgstr "Ühtegi filtrit ei leitud."
 
-#: filter/kmfilterdialog.cpp:710
+#: filter/kmfilterdialog.cpp:715
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1463,21 +1463,21 @@ msgstr ""
 "Mõned filtrid on muudetud, aga mitte veel salvestatud.<br>Filtrid tuleb "
 "salvestada, enne kui neid saab rakendada."
 
-#: filter/kmfilterdialog.cpp:716
+#: filter/kmfilterdialog.cpp:721
 #, kde-format
 msgid "We cannot convert all KMail filters to sieve scripts but we can try :)"
 msgstr ""
 "Me ei suuda teisendada kõiki KMaili filtreid sieve skriptideks, aga me "
 "proovime :-)"
 
-#: filter/kmfilterdialog.cpp:717 filter/kmfilterdialog.cpp:733
+#: filter/kmfilterdialog.cpp:722 filter/kmfilterdialog.cpp:738
 #, fuzzy, kde-format
 #| msgid "Convert KMail filters to sieve scripts"
 msgctxt "@title:window"
 msgid "Convert KMail filters to sieve scripts"
 msgstr "KMaili filtrite teisendamine sieve skriptideks"
 
-#: filter/kmfilterdialog.cpp:733
+#: filter/kmfilterdialog.cpp:738
 #, kde-format
 msgid "No filters selected."
 msgstr "Filter on valimata."
@@ -2936,19 +2936,19 @@ msgctxt "@action"
 msgid "Insert Snippet"
 msgstr "Lisa tekstijupp"
 
-#: snippets/snippetsmodel.cpp:524 snippets/snippetsmodel.cpp:553
+#: snippets/snippetsmodel.cpp:525 snippets/snippetsmodel.cpp:554
 #, kde-format
 msgid "Do you want to update snippet?"
 msgstr "Kas tõesti uuendada tekstijuppi?"
 
-#: snippets/snippetsmodel.cpp:525 snippets/snippetsmodel.cpp:554
+#: snippets/snippetsmodel.cpp:526 snippets/snippetsmodel.cpp:555
 #, fuzzy, kde-format
 #| msgid "Update snippet"
 msgctxt "@title:window"
 msgid "Update snippet"
 msgstr "Uuenda tekstijuppi"
 
-#: snippets/snippetsmodel.cpp:526 snippets/snippetsmodel.cpp:555
+#: snippets/snippetsmodel.cpp:527 snippets/snippetsmodel.cpp:556
 #, fuzzy, kde-format
 #| msgid "Update snippet"
 msgctxt "@action:button"

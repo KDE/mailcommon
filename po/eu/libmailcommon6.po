@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-09-28 20:54+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -985,7 +985,7 @@ msgstr "%1 Gmail iragazkia"
 msgid "Procmail filter %1"
 msgstr "%1 Procmail iragazkia"
 
-#: filter/filterimporterexporter.cpp:112
+#: filter/filterimporterexporter.cpp:121
 #, kde-format
 msgid ""
 "The following filters have not been saved because they were invalid (e.g. "
@@ -994,50 +994,50 @@ msgstr ""
 "Ondoko iragazkiak ez dira gorde baliogabeak zirelako (adib. ekintzarik edo "
 "bilaketa araurik ez zutelako)."
 
-#: filter/filterimporterexporter.cpp:138
+#: filter/filterimporterexporter.cpp:147
 #, kde-format
 msgctxt "@title:window"
 msgid "Import KMail Filters"
 msgstr "Inportatu KMail iragazkiak"
 
-#: filter/filterimporterexporter.cpp:146
+#: filter/filterimporterexporter.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Evolution Filters"
 msgstr "Inportatu Evolution iragazkiak"
 
-#: filter/filterimporterexporter.cpp:150
+#: filter/filterimporterexporter.cpp:159
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Sylpheed Filters"
 msgstr "Inportatu Sylpheed iragazkiak"
 
-#: filter/filterimporterexporter.cpp:154
+#: filter/filterimporterexporter.cpp:163
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Procmail Filters"
 msgstr "Inportatu Procmail iragazkiak"
 
-#: filter/filterimporterexporter.cpp:158
+#: filter/filterimporterexporter.cpp:167
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Balsa Filters"
 msgstr "Inportatu Balsa iragazkiak"
 
-#: filter/filterimporterexporter.cpp:162
+#: filter/filterimporterexporter.cpp:171
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Claws Mail Filters"
 msgstr "Inportatu Claws Mail iragazkiak"
 
-#: filter/filterimporterexporter.cpp:166
+#: filter/filterimporterexporter.cpp:175
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Gmail Filters"
 msgstr "Inportatu Gmail iragazkiak"
 
-#: filter/filterimporterexporter.cpp:180 filter/filterimporterexporter.cpp:216
-#: filter/filterimporterexporter.cpp:236
+#: filter/filterimporterexporter.cpp:189 filter/filterimporterexporter.cpp:225
+#: filter/filterimporterexporter.cpp:245
 #, kde-format
 msgid ""
 "The selected file is not readable. Your file access permissions might be "
@@ -1046,7 +1046,7 @@ msgstr ""
 "Hautatutako fitxategia ezin da irakurri. Baliteke fitxategietara sartzeko "
 "dituzun baimenak nahikoa ez izatea."
 
-#: filter/filterimporterexporter.cpp:316
+#: filter/filterimporterexporter.cpp:325
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Filters"
@@ -1108,141 +1108,141 @@ msgstr "Kontu-izena"
 msgid "Type"
 msgstr "Mota"
 
-#: filter/kmfilterdialog.cpp:72
+#: filter/kmfilterdialog.cpp:73
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Rules"
 msgstr "Iragazte arauak"
 
-#: filter/kmfilterdialog.cpp:90
+#: filter/kmfilterdialog.cpp:91
 #, kde-format
 msgid "Import…"
 msgstr "Inportatu…"
 
-#: filter/kmfilterdialog.cpp:92
+#: filter/kmfilterdialog.cpp:93
 #, kde-format
 msgid "Export…"
 msgstr "Esportatu…"
 
-#: filter/kmfilterdialog.cpp:94
+#: filter/kmfilterdialog.cpp:95
 #, kde-format
 msgid "Convert to…"
 msgstr "Bihurtu…"
 
-#: filter/kmfilterdialog.cpp:98
+#: filter/kmfilterdialog.cpp:99
 #, kde-format
 msgctxt "@action"
 msgid "KMail filters"
 msgstr "KMail iragazkiak"
 
-#: filter/kmfilterdialog.cpp:102
+#: filter/kmfilterdialog.cpp:103
 #, kde-format
 msgctxt "@action"
 msgid "Thunderbird filters"
 msgstr "Thunderbird iragazkiak"
 
-#: filter/kmfilterdialog.cpp:106
+#: filter/kmfilterdialog.cpp:107
 #, kde-format
 msgctxt "@action"
 msgid "Evolution filters"
 msgstr "Evolution iragazkiak"
 
-#: filter/kmfilterdialog.cpp:110
+#: filter/kmfilterdialog.cpp:111
 #, kde-format
 msgctxt "@action"
 msgid "Sylpheed filters"
 msgstr "Sylpheed iragazkiak"
 
-#: filter/kmfilterdialog.cpp:114
+#: filter/kmfilterdialog.cpp:115
 #, kde-format
 msgctxt "@action"
 msgid "Procmail filters"
 msgstr "Procmail iragazkiak"
 
-#: filter/kmfilterdialog.cpp:118
+#: filter/kmfilterdialog.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Balsa filters"
 msgstr "Balsa iragazkiak"
 
-#: filter/kmfilterdialog.cpp:122
+#: filter/kmfilterdialog.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Claws Mail filters"
 msgstr "Claws Mail iragazkiak"
 
-#: filter/kmfilterdialog.cpp:126
+#: filter/kmfilterdialog.cpp:127
 #, kde-format
 msgctxt "@action"
 msgid "Icedove Mail filters"
 msgstr "Icedove Mail iragazkiak"
 
-#: filter/kmfilterdialog.cpp:132
+#: filter/kmfilterdialog.cpp:133
 #, kde-format
 msgctxt "@action"
 msgid "Gmail filters"
 msgstr "Gmail iragazkiak"
 
-#: filter/kmfilterdialog.cpp:140
+#: filter/kmfilterdialog.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Sieve script"
 msgstr "Sieve gidoia"
 
-#: filter/kmfilterdialog.cpp:162
+#: filter/kmfilterdialog.cpp:163
 #, kde-format
 msgid "Available Filters"
 msgstr "Iragazki erabilgarriak"
 
-#: filter/kmfilterdialog.cpp:168
+#: filter/kmfilterdialog.cpp:169
 #, kde-format
 msgctxt "General mail filter settings."
 msgid "General"
 msgstr "Orokorra"
 
-#: filter/kmfilterdialog.cpp:172
+#: filter/kmfilterdialog.cpp:173
 #, kde-format
 msgctxt "Advanced mail filter settings."
 msgid "Advanced"
 msgstr "Aurreratua"
 
-#: filter/kmfilterdialog.cpp:182
+#: filter/kmfilterdialog.cpp:183
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Filter actions:"
 msgstr "Iragazte ekintzak:"
 
-#: filter/kmfilterdialog.cpp:193
+#: filter/kmfilterdialog.cpp:194
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter to incoming messages:"
 msgstr "Aplikatu iragazki hau sarrerako mezuetan:"
 
-#: filter/kmfilterdialog.cpp:203
+#: filter/kmfilterdialog.cpp:204
 #, kde-format
 msgctxt "@option:radio"
 msgid "From all accounts"
 msgstr "Kontu guztietatik"
 
-#: filter/kmfilterdialog.cpp:207
+#: filter/kmfilterdialog.cpp:208
 #, kde-format
 msgctxt "@option:radio"
 msgid "From all but online IMAP accounts"
 msgstr "Guztietatik lerroko IMAP kontuetatik izan ezik"
 
-#: filter/kmfilterdialog.cpp:211
+#: filter/kmfilterdialog.cpp:212
 #, kde-format
 msgctxt "@option:radio"
 msgid "From selected accounts only"
 msgstr "Hautatutako kontuetatik bakarrik"
 
-#: filter/kmfilterdialog.cpp:219
+#: filter/kmfilterdialog.cpp:220
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter to &sent messages"
 msgstr "Aplikatu iragazki hau &bidalitako mezuetan"
 
-#: filter/kmfilterdialog.cpp:221
+#: filter/kmfilterdialog.cpp:222
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>after</b> the message is sent and it will "
@@ -1255,13 +1255,13 @@ msgstr ""
 "badago, mesedez, erabili \"Aplikatu iragazki hau mezuak bidali <b>aurretik</"
 "b>\".</p>"
 
-#: filter/kmfilterdialog.cpp:227
+#: filter/kmfilterdialog.cpp:228
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter &before sending messages"
 msgstr "Aplikatu iragazki hau mezuak bidali &aurretik"
 
-#: filter/kmfilterdialog.cpp:229
+#: filter/kmfilterdialog.cpp:230
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>before</b> the message is sent and it "
@@ -1272,19 +1272,19 @@ msgstr ""
 "kopia lokalari eta bidalitakoari eragingo die.</p><p>Hau beharrezkoa da "
 "hartzailearen kopia ere aldatu beharra badago.</p>"
 
-#: filter/kmfilterdialog.cpp:234
+#: filter/kmfilterdialog.cpp:235
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter on manual &filtering"
 msgstr "Aplikatu iragazki hau eskuz ira&gaztean"
 
-#: filter/kmfilterdialog.cpp:237
+#: filter/kmfilterdialog.cpp:238
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter on inbound emails in all folders"
 msgstr "Aplikatu iragazki hau karpeta guztietako sarrerako e-postetan"
 
-#: filter/kmfilterdialog.cpp:239
+#: filter/kmfilterdialog.cpp:240
 #, kde-format
 msgid ""
 "<p>The filter will be applied on inbound emails from all folders belonging "
@@ -1297,59 +1297,59 @@ msgstr ""
 "zerbitzari aldeko iragazkien bidez beste karpeta batzuetara mugitu ahal izan "
 "diren, iragazki lokalak erabiltzean.</p>"
 
-#: filter/kmfilterdialog.cpp:245
+#: filter/kmfilterdialog.cpp:246
 #, kde-format
 msgctxt "@option:check"
 msgid "If this filter &matches, stop processing here"
 msgstr "Iragazki hau bat &badator, gelditu hemen prozesatzea"
 
-#: filter/kmfilterdialog.cpp:248
+#: filter/kmfilterdialog.cpp:249
 #, kde-format
 msgctxt "@option:check"
 msgid "Add this filter to the Apply Filter menu"
 msgstr "Gehitu iragazki hau Aplikatu Iragazkia menuan"
 
-#: filter/kmfilterdialog.cpp:266
+#: filter/kmfilterdialog.cpp:267
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally add this filter to the toolbar"
 msgstr "Gainera, gehitu iragazki hau tresna-barran"
 
-#: filter/kmfilterdialog.cpp:273
+#: filter/kmfilterdialog.cpp:274
 #, kde-format
 msgid "Shortcut:"
 msgstr "Lasterbidea:"
 
-#: filter/kmfilterdialog.cpp:279
+#: filter/kmfilterdialog.cpp:280
 #, kde-format
 msgid "Icon for this filter:"
 msgstr "Iragazki honetarako ikonoa:"
 
-#: filter/kmfilterdialog.cpp:287
+#: filter/kmfilterdialog.cpp:288
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Run selected filter(s) on: "
 msgstr "Exekutatu hautatutako iragazkia(k) hemen:"
 
-#: filter/kmfilterdialog.cpp:293
+#: filter/kmfilterdialog.cpp:294
 #, kde-format
 msgctxt "@action:button"
 msgid "Run Now"
 msgstr "Exekutatu orain"
 
-#: filter/kmfilterdialog.cpp:420
+#: filter/kmfilterdialog.cpp:421
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply this filter since there are no folders selected."
 msgstr "Ezin ditu iragazki hauek erabili karpetarik ez delako hautatu."
 
-#: filter/kmfilterdialog.cpp:421
+#: filter/kmfilterdialog.cpp:422
 #, kde-format
 msgctxt "@title:window"
 msgid "No folder selected."
 msgstr "Ez da karpetarik hautatu."
 
-#: filter/kmfilterdialog.cpp:428
+#: filter/kmfilterdialog.cpp:429
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1359,13 +1359,13 @@ msgstr ""
 "Iragazki batzuk aldatu dira baina ez dira oraindik gorde. Zure iragazkiak "
 "gorde behar dituzu haiek ezarri ahal izateko."
 
-#: filter/kmfilterdialog.cpp:430 filter/kmfilterdialog.cpp:712
+#: filter/kmfilterdialog.cpp:431 filter/kmfilterdialog.cpp:717
 #, kde-format
 msgctxt "@title:window"
 msgid "Filters changed."
 msgstr "Iragazkiak aldatu dira."
 
-#: filter/kmfilterdialog.cpp:437
+#: filter/kmfilterdialog.cpp:438
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply a filter since there are no filters currently selected."
@@ -1373,28 +1373,28 @@ msgstr ""
 "Ezin du iragazki bat erabili une honetan ez dagoelako hautatutako "
 "iragazkirik."
 
-#: filter/kmfilterdialog.cpp:438
+#: filter/kmfilterdialog.cpp:439
 #, kde-format
 msgctxt "@title:window"
 msgid "No filters selected."
 msgstr "Ez da iragazkirik hautatu."
 
-#: filter/kmfilterdialog.cpp:662
+#: filter/kmfilterdialog.cpp:667
 #, kde-format
 msgid "No filter was imported."
 msgstr "Ez da iragazkirik inportatu."
 
-#: filter/kmfilterdialog.cpp:673
+#: filter/kmfilterdialog.cpp:678
 #, kde-format
 msgid "Filters which were imported:"
 msgstr "Inportatu diren iragazkiak:"
 
-#: filter/kmfilterdialog.cpp:685
+#: filter/kmfilterdialog.cpp:690
 #, kde-format
 msgid "No filter found."
 msgstr "Ez da iragazkirik aurkitu."
 
-#: filter/kmfilterdialog.cpp:710
+#: filter/kmfilterdialog.cpp:715
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1404,20 +1404,20 @@ msgstr ""
 "Iragazki batzuk aldatu dira baina ez dira oraindik gorde.<br>Zure iragazkiak "
 "gorde behar dituzu haiek ezarri ahal izateko."
 
-#: filter/kmfilterdialog.cpp:716
+#: filter/kmfilterdialog.cpp:721
 #, kde-format
 msgid "We cannot convert all KMail filters to sieve scripts but we can try :)"
 msgstr ""
 "Ezin ditugu KMail-eko iragazki guztiak bahetzeko gidoi bihurtu, baina saia "
 "gaitezke :)"
 
-#: filter/kmfilterdialog.cpp:717 filter/kmfilterdialog.cpp:733
+#: filter/kmfilterdialog.cpp:722 filter/kmfilterdialog.cpp:738
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert KMail filters to sieve scripts"
 msgstr "KMail iragazkiak bahetzeko gidoi bihurtu"
 
-#: filter/kmfilterdialog.cpp:733
+#: filter/kmfilterdialog.cpp:738
 #, kde-format
 msgid "No filters selected."
 msgstr "Ez da iragazkirik hautatu."
@@ -2813,18 +2813,18 @@ msgctxt "@action"
 msgid "Insert Snippet"
 msgstr "Sartu testu-zatia"
 
-#: snippets/snippetsmodel.cpp:524 snippets/snippetsmodel.cpp:553
+#: snippets/snippetsmodel.cpp:525 snippets/snippetsmodel.cpp:554
 #, kde-format
 msgid "Do you want to update snippet?"
 msgstr "Testu-zatia eguneratu nahi duzu?"
 
-#: snippets/snippetsmodel.cpp:525 snippets/snippetsmodel.cpp:554
+#: snippets/snippetsmodel.cpp:526 snippets/snippetsmodel.cpp:555
 #, kde-format
 msgctxt "@title:window"
 msgid "Update snippet"
 msgstr "Eguneratu testu-zatia"
 
-#: snippets/snippetsmodel.cpp:526 snippets/snippetsmodel.cpp:555
+#: snippets/snippetsmodel.cpp:527 snippets/snippetsmodel.cpp:556
 #, kde-format
 msgctxt "@action:button"
 msgid "Update"
