@@ -42,6 +42,8 @@ class KMFilterListBox;
 
 class KJob;
 
+namespace MailCommon
+{
 /*!
  * \class MailCommon::KMFilterDialog
  * \inmodule MailCommon
@@ -99,13 +101,6 @@ class KJob;
  *
  * \author Marc Mutz <mutz@kde.org>, based upon work by Stefan Taferner <taferner@kde.org>.
  * \sa MailCommon::MailFilter MailCommon::SearchPatternEdit
- */
-namespace MailCommon
-{
-/*!
- * \class MailCommon::KMFilterDialog
- * \inmodule MailCommon
- * \inheaderfile MailCommon/KMFilterDialog
  */
 class MAILCOMMON_EXPORT KMFilterDialog : public QDialog
 {

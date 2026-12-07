@@ -22,6 +22,7 @@ class AccountActivitiesAbstract;
 
 namespace MailCommon
 {
+class FolderRequesterPrivate;
 /*!
  * \class MailCommon::FolderRequester
  * \inmodule MailCommon
@@ -38,12 +39,6 @@ namespace MailCommon
  *  - merge that into CollectionDialog
  *  - or allow to replace the built-in dialog by your own
  * - Allow to pass in an existing ETM, to remove the Kernel dependency
- */
-class FolderRequesterPrivate;
-/*!
- * \class MailCommon::FolderRequester
- * \inmodule MailCommon
- * \inheaderfile MailCommon/FolderRequester
  */
 class MAILCOMMON_EXPORT FolderRequester : public QWidget
 {

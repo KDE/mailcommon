@@ -22,6 +22,7 @@ class QStackedWidget;
 
 namespace MailCommon
 {
+class SearchRuleWidgetLister;
 /*!
  * \class MailCommon::SearchPatternEdit
  * \inmodule MailCommon
@@ -57,12 +58,6 @@ namespace MailCommon
  * \brief A widget which allows editing a set of MailCommon::SearchRule's.
  *
  * \author Marc Mutz <mutz@kde.org>
- */
-class SearchRuleWidgetLister;
-/*!
- * \class MailCommon::SearchPatternEdit
- * \inmodule MailCommon
- * \inheaderfile MailCommon/SearchPatternEdit
  */
 class MAILCOMMON_EXPORT SearchPatternEdit : public QWidget
 {
