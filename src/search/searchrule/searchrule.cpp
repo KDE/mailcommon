@@ -55,6 +55,110 @@ static const int numFuncConfigNames = sizeof funcConfigNames / sizeof *funcConfi
 //==================================================
 
 using namespace Qt::Literals::StringLiterals;
+
+namespace
+{
+[[nodiscard]] SearchRule::Function configValueToFunc(const char *str)
+{
+    if (!str) {
+        return SearchRule::FuncNone;
+    }
+
+    for (int i = 0; i < numFuncConfigNames; ++i) {
+        if (qstricmp(funcConfigNames[i], str) == 0) {
+            return static_cast<SearchRule::Function>(i);
+        }
+    }
+
+    return SearchRule::FuncNone;
+}
+
+[[nodiscard]] QString functionToString(SearchRule::Function function)
+{
+    if (function != SearchRule::FuncNone) {
+        return funcConfigNames[int(function)];
+    } else {
+        return QStringLiteral("invalid");
+    }
+}
+
+[[nodiscard]] QString conditionToString(SearchRule::Function function)
+{
+    QString str;
+    switch (function) {
+    case SearchRule::FuncEquals:
+        str = i18n("equal");
+        break;
+    case SearchRule::FuncNotEqual:
+        str = i18n("not equal");
+        break;
+    case SearchRule::FuncIsGreater:
+        str = i18n("is greater");
+        break;
+    case SearchRule::FuncIsLessOrEqual:
+        str = i18n("is less or equal");
+        break;
+    case SearchRule::FuncIsLess:
+        str = i18n("is less");
+        break;
+    case SearchRule::FuncIsGreaterOrEqual:
+        str = i18n("is greater or equal");
+        break;
+    case SearchRule::FuncIsInAddressbook:
+        str = i18n("is in addressbook");
+        break;
+    case SearchRule::FuncIsNotInAddressbook:
+        str = i18n("is not in addressbook");
+        break;
+    case SearchRule::FuncIsInCategory:
+        str = i18n("is in category");
+        break;
+    case SearchRule::FuncIsNotInCategory:
+        str = i18n("is in category");
+        break;
+    case SearchRule::FuncHasAttachment:
+        str = i18n("has an attachment");
+        break;
+    case SearchRule::FuncHasNoAttachment:
+        str = i18n("has not an attachment");
+        break;
+    case SearchRule::FuncHasInvitation:
+        str = i18n("has an invitation");
+        break;
+    case SearchRule::FuncHasNoInvitation:
+        str = i18n("has not an invitation");
+        break;
+    case SearchRule::FuncStartWith:
+        str = i18n("start with");
+        break;
+    case SearchRule::FuncNotStartWith:
+        str = i18n("not start with");
+        break;
+    case SearchRule::FuncEndWith:
+        str = i18n("end with");
+        break;
+    case SearchRule::FuncNotEndWith:
+        str = i18n("not end with");
+        break;
+    case SearchRule::FuncNone:
+        str = i18n("none");
+        break;
+    case SearchRule::FuncContains:
+        str = i18n("contains");
+        break;
+    case SearchRule::FuncContainsNot:
+        str = i18n("not contains");
+        break;
+    case SearchRule::FuncRegExp:
+        str = i18n("has regexp");
+        break;
+    case SearchRule::FuncNotRegExp:
+        str = i18n("not regexp");
+        break;
+    }
+    return str;
+}
+}
 SearchRule::SearchRule(const QByteArray &field, Function func, const QString &contents)
     : mField(field)
     , mFunction(func)
@@ -142,30 +246,6 @@ SearchRule::Ptr SearchRule::createInstance(QDataStream &s)
 
 SearchRule::~SearchRule() = default;
 
-SearchRule::Function SearchRule::configValueToFunc(const char *str)
-{
-    if (!str) {
-        return FuncNone;
-    }
-
-    for (int i = 0; i < numFuncConfigNames; ++i) {
-        if (qstricmp(funcConfigNames[i], str) == 0) {
-            return static_cast<Function>(i);
-        }
-    }
-
-    return FuncNone;
-}
-
-QString SearchRule::functionToString(Function function)
-{
-    if (function != FuncNone) {
-        return funcConfigNames[int(function)];
-    } else {
-        return QStringLiteral("invalid");
-    }
-}
-
 void SearchRule::writeConfig(KConfigGroup &config, int aIdx) const
 {
     const char cIdx = char('A' + aIdx);
@@ -176,83 +256,6 @@ void SearchRule::writeConfig(KConfigGroup &config, int aIdx) const
     config.writeEntry(field + cIdx, /*QString*/ (mField));
     config.writeEntry(func + cIdx, functionToString(mFunction));
     config.writeEntry(contents + cIdx, mContents);
-}
-
-QString SearchRule::conditionToString(Function function)
-{
-    QString str;
-    switch (function) {
-    case FuncEquals:
-        str = i18n("equal");
-        break;
-    case FuncNotEqual:
-        str = i18n("not equal");
-        break;
-    case FuncIsGreater:
-        str = i18n("is greater");
-        break;
-    case FuncIsLessOrEqual:
-        str = i18n("is less or equal");
-        break;
-    case FuncIsLess:
-        str = i18n("is less");
-        break;
-    case FuncIsGreaterOrEqual:
-        str = i18n("is greater or equal");
-        break;
-    case FuncIsInAddressbook:
-        str = i18n("is in addressbook");
-        break;
-    case FuncIsNotInAddressbook:
-        str = i18n("is not in addressbook");
-        break;
-    case FuncIsInCategory:
-        str = i18n("is in category");
-        break;
-    case FuncIsNotInCategory:
-        str = i18n("is in category");
-        break;
-    case FuncHasAttachment:
-        str = i18n("has an attachment");
-        break;
-    case FuncHasNoAttachment:
-        str = i18n("has not an attachment");
-        break;
-    case FuncHasInvitation:
-        str = i18n("has an invitation");
-        break;
-    case FuncHasNoInvitation:
-        str = i18n("has not an invitation");
-        break;
-    case FuncStartWith:
-        str = i18n("start with");
-        break;
-    case FuncNotStartWith:
-        str = i18n("not start with");
-        break;
-    case FuncEndWith:
-        str = i18n("end with");
-        break;
-    case FuncNotEndWith:
-        str = i18n("not end with");
-        break;
-    case FuncNone:
-        str = i18n("none");
-        break;
-    case FuncContains:
-        str = i18n("contains");
-        break;
-    case FuncContainsNot:
-        str = i18n("not contains");
-        break;
-    case FuncRegExp:
-        str = i18n("has regexp");
-        break;
-    case FuncNotRegExp:
-        str = i18n("not regexp");
-        break;
-    }
-    return str;
 }
 
 void SearchRule::generateSieveScript(QStringList &requireModules, QString &code)

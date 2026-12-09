@@ -286,7 +286,6 @@ protected:
     /*!
      * Used internally to translate i18n-ized pseudo-headers back to English.
      */
-    static QByteArray ruleFieldToEnglish(const QString &i18nVal);
 
     /*!
      * Used internally to find the corresponding index into the field

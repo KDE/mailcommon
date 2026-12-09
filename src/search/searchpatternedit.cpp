@@ -58,6 +58,19 @@ static const struct {
                          {"<invitation>", kli18n("Invitation")}};
 static const int SpecialRuleFieldsCount = sizeof(SpecialRuleFields) / sizeof(*SpecialRuleFields);
 
+namespace
+{
+[[nodiscard]] QByteArray ruleFieldToEnglish(const QString &i18nVal)
+{
+    for (int i = 0; i < SpecialRuleFieldsCount; ++i) {
+        if (i18nVal == SpecialRuleFields[i].getLocalizedDisplayName()) {
+            return SpecialRuleFields[i].internalName;
+        }
+    }
+    return i18nVal.toLatin1();
+}
+}
+
 //=============================================================================
 //
 // class SearchRuleWidget
@@ -277,16 +290,6 @@ void SearchRuleWidget::slotValueChanged()
 void SearchRuleWidget::slotReturnPressed()
 {
     Q_EMIT returnPressed();
-}
-
-QByteArray SearchRuleWidget::ruleFieldToEnglish(const QString &i18nVal)
-{
-    for (int i = 0; i < SpecialRuleFieldsCount; ++i) {
-        if (i18nVal == SpecialRuleFields[i].getLocalizedDisplayName()) {
-            return SpecialRuleFields[i].internalName;
-        }
-    }
-    return i18nVal.toLatin1();
 }
 
 int SearchRuleWidget::ruleFieldToId(const QString &i18nVal)

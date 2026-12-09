@@ -342,10 +342,6 @@ protected:
     void maybeLogMatchResult(bool result) const;
 
 private:
-    MAILCOMMON_NO_EXPORT static Function configValueToFunc(const char *);
-    MAILCOMMON_NO_EXPORT static QString functionToString(Function);
-    MAILCOMMON_NO_EXPORT QString conditionToString(Function function);
-
     QByteArray mField;
     Function mFunction;
     QString mContents;

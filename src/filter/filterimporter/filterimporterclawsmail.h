@@ -56,7 +56,6 @@ public:
     [[nodiscard]] MailFilter *parseLine(const QString &line);
 
 private:
-    [[nodiscard]] MAILCOMMON_NO_EXPORT QString extractString(const QString &tmp, int &pos);
     [[nodiscard]] MAILCOMMON_NO_EXPORT QString extractConditions(const QString &line, MailFilter *filter);
     [[nodiscard]] MAILCOMMON_NO_EXPORT QString extractActions(const QString &line, MailFilter *filter);
     MAILCOMMON_NO_EXPORT void readStream(QTextStream &stream);

@@ -25,6 +25,24 @@
 
 using namespace MailCommon;
 
+namespace
+{
+[[nodiscard]] bool ignoreUnreadFolder(const Akonadi::Collection &collection, bool confirm)
+{
+    if (!confirm) {
+        return false;
+    }
+
+    // Skip drafts, sent mail and templates as well, when reading mail with the
+    // space bar - but not when changing into the next folder with unread mail
+    // via ctrl+ or ctrl- so we do this only if (confirm == true), which means
+    // we are doing readOn.
+
+    return collection == Kernel::self()->draftsCollectionFolder() || collection == Kernel::self()->templatesCollectionFolder()
+        || collection == Kernel::self()->sentCollectionFolder();
+}
+}
+
 FolderTreeView::FolderTreeView(QWidget *parent, bool showUnreadCount)
     : Akonadi::EntityTreeView(parent)
 {
@@ -444,21 +462,6 @@ bool FolderTreeView::trySelectNextUnreadFolder(const QModelIndex &current, Searc
     }
 
     return false;
-}
-
-bool FolderTreeView::ignoreUnreadFolder(const Akonadi::Collection &collection, bool confirm) const
-{
-    if (!confirm) {
-        return false;
-    }
-
-    // Skip drafts, sent mail and templates as well, when reading mail with the
-    // space bar - but not when changing into the next folder with unread mail
-    // via ctrl+ or ctrl- so we do this only if (confirm == true), which means
-    // we are doing readOn.
-
-    return collection == Kernel::self()->draftsCollectionFolder() || collection == Kernel::self()->templatesCollectionFolder()
-        || collection == Kernel::self()->sentCollectionFolder();
 }
 
 bool FolderTreeView::allowedToEnterFolder(const Akonadi::Collection &collection, bool confirm) const

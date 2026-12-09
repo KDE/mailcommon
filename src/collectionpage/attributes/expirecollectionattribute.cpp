@@ -12,6 +12,25 @@
 
 using namespace MailCommon;
 
+namespace
+{
+[[nodiscard]] int daysToExpireFromUnits(int number, ExpireCollectionAttribute::ExpireUnits units)
+{
+    switch (units) {
+    case ExpireCollectionAttribute::ExpireDays: // Days
+        return number;
+    case ExpireCollectionAttribute::ExpireWeeks: // Weeks
+        return number * 7;
+    case ExpireCollectionAttribute::ExpireMonths: // Months - this could be better
+        // rather than assuming 31day months.
+        return number * 31;
+    default: // this avoids a compiler warning (not handled enumeration values)
+        ;
+    }
+    return -1;
+}
+}
+
 ExpireCollectionAttribute::ExpireCollectionAttribute() = default;
 
 QByteArray ExpireCollectionAttribute::type() const
@@ -119,22 +138,6 @@ bool ExpireCollectionAttribute::operator==(const ExpireCollectionAttribute &othe
         && (mExpireToFolderId == other.mExpireToFolderId) && (mExpireMessagesWithValidDate == other.mExpireMessagesWithValidDate);
 }
 
-int ExpireCollectionAttribute::daysToExpire(int number, ExpireCollectionAttribute::ExpireUnits units)
-{
-    switch (units) {
-    case ExpireCollectionAttribute::ExpireDays: // Days
-        return number;
-    case ExpireCollectionAttribute::ExpireWeeks: // Weeks
-        return number * 7;
-    case ExpireCollectionAttribute::ExpireMonths: // Months - this could be better
-        // rather than assuming 31day months.
-        return number * 31;
-    default: // this avoids a compiler warning (not handled enumeration values)
-        ;
-    }
-    return -1;
-}
-
 bool ExpireCollectionAttribute::expireMessagesWithValidDate() const
 {
     return mExpireMessagesWithValidDate;
@@ -147,8 +150,8 @@ void ExpireCollectionAttribute::setExpireMessagesWithValidDate(bool expireMessag
 
 void ExpireCollectionAttribute::daysToExpire(int &unreadDays, int &readDays) const
 {
-    unreadDays = ExpireCollectionAttribute::daysToExpire(unreadExpireAge(), unreadExpireUnits());
-    readDays = ExpireCollectionAttribute::daysToExpire(readExpireAge(), readExpireUnits());
+    unreadDays = daysToExpireFromUnits(unreadExpireAge(), unreadExpireUnits());
+    readDays = daysToExpireFromUnits(readExpireAge(), readExpireUnits());
 }
 
 QByteArray ExpireCollectionAttribute::serialized() const

@@ -16,6 +16,37 @@
 using namespace MailCommon;
 
 using namespace Qt::Literals::StringLiterals;
+
+namespace
+{
+[[nodiscard]] QString extractString(const QString &tmp, int &pos)
+{
+    QString name;
+    QChar previousChar;
+    int i = 0;
+    for (; i < tmp.length(); ++i) {
+        const QChar currentChar = tmp.at(i);
+        if (i == 0 && (currentChar.isSpace() || currentChar == u'"')) {
+        } else {
+            if (currentChar != u'"') {
+                if (currentChar != u'\\') {
+                    name += currentChar;
+                }
+            } else {
+                if (previousChar == u'\\') {
+                    name += currentChar;
+                } else {
+                    break;
+                }
+            }
+            previousChar = currentChar;
+        }
+    }
+    pos = i;
+    qCDebug(MAILCOMMON_LOG) << " name " << name;
+    return name;
+}
+}
 FilterImporterClawsMails::FilterImporterClawsMails(QFile *file)
 
 {
@@ -106,32 +137,4 @@ QString FilterImporterClawsMails::extractConditions(const QString &line, MailFil
     filter->pattern()->setOp(SearchPattern::OpAnd);
     // TODO
     return {};
-}
-
-QString FilterImporterClawsMails::extractString(const QString &tmp, int &pos)
-{
-    QString name;
-    QChar previousChar;
-    int i = 0;
-    for (; i < tmp.length(); ++i) {
-        const QChar currentChar = tmp.at(i);
-        if (i == 0 && (currentChar.isSpace() || currentChar == u'"')) {
-        } else {
-            if (currentChar != u'"') {
-                if (currentChar != u'\\') {
-                    name += currentChar;
-                }
-            } else {
-                if (previousChar == u'\\') {
-                    name += currentChar;
-                } else {
-                    break;
-                }
-            }
-            previousChar = currentChar;
-        }
-    }
-    pos = i;
-    qCDebug(MAILCOMMON_LOG) << " name " << name;
-    return name;
 }
