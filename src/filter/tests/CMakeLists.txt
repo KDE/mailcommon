@@ -29,11 +29,7 @@ add_executable(
     ../../../autotests/dummykernel.h
 )
 ecm_mark_as_test(filteractionmissingsoundurldialogui)
-target_link_libraries(
-    filteractionmissingsoundurldialogui
-    KPim6::MailCommon
-    KF6::KIOWidgets
-)
+target_link_libraries(filteractionmissingsoundurldialogui KPim6::MailCommon)
 
 add_executable(
     filteractionmissingtemplatedialoggui
@@ -51,11 +47,7 @@ add_executable(
     ../../../autotests/dummykernel.h
 )
 ecm_mark_as_test(filteractionmissingtransportdialoggui)
-target_link_libraries(
-    filteractionmissingtransportdialoggui
-    KPim6::MailCommon
-    KPim6::MailTransport
-)
+target_link_libraries(filteractionmissingtransportdialoggui KPim6::MailCommon)
 
 add_executable(
     filteractionmissingaccountdialoggui
