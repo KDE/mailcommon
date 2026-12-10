@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-08-13 11:50+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1832,69 +1832,69 @@ msgctxt "@title:window"
 msgid "Folder creation failed"
 msgstr "Помилка створення теки"
 
-#: folder/foldertreeview.cpp:129
+#: folder/foldertreeview.cpp:147
 #, kde-format
 msgid "View Columns"
 msgstr "Перегляд стовпчиками"
 
-#: folder/foldertreeview.cpp:139
+#: folder/foldertreeview.cpp:157
 #, kde-format
 msgid "Icon Size"
 msgstr "Розмір піктограм"
 
-#: folder/foldertreeview.cpp:155
+#: folder/foldertreeview.cpp:173
 #, kde-format
 msgid "Display Tooltips"
 msgstr "Показувати підказки"
 
-#: folder/foldertreeview.cpp:159
+#: folder/foldertreeview.cpp:177
 #, kde-format
 msgctxt "@action:inmenu Always display tooltips"
 msgid "Always"
 msgstr "Завжди"
 
-#: folder/foldertreeview.cpp:166
+#: folder/foldertreeview.cpp:184
 #, kde-format
 msgctxt "@action:inmenu Never display tooltips."
 msgid "Never"
 msgstr "Ніколи"
 
-#: folder/foldertreeview.cpp:173
+#: folder/foldertreeview.cpp:191
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Sort Items"
 msgstr "Впорядкувати елементи"
 
-#: folder/foldertreeview.cpp:177
+#: folder/foldertreeview.cpp:195
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Automatically, by Current Column"
 msgstr "Автоматично, за поточним стовпчиком"
 
-#: folder/foldertreeview.cpp:184
+#: folder/foldertreeview.cpp:202
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually, by Drag And Drop"
 msgstr "Вручну, перетягуванням зі скиданням"
 
-#: folder/foldertreeview.cpp:474 folder/foldertreeview.cpp:516
+#: folder/foldertreeview.cpp:477 folder/foldertreeview.cpp:519
 #, kde-format
 msgid "<qt>Go to the next unread message in folder <b>%1</b>?</qt>"
 msgstr "<qt>До наступного непрочитаного у теці <b>%1</b>?</qt>"
 
-#: folder/foldertreeview.cpp:475 folder/foldertreeview.cpp:517
+#: folder/foldertreeview.cpp:478 folder/foldertreeview.cpp:520
 #, kde-format
 msgctxt "@title:window"
 msgid "Go to Next Unread Message"
 msgstr "До наступного непрочитаного"
 
-#: folder/foldertreeview.cpp:476 folder/foldertreeview.cpp:518
+#: folder/foldertreeview.cpp:479 folder/foldertreeview.cpp:521
 #, kde-format
 msgctxt "@action:button"
 msgid "Go To"
 msgstr "Перейти"
 
-#: folder/foldertreeview.cpp:477 folder/foldertreeview.cpp:519
+#: folder/foldertreeview.cpp:480 folder/foldertreeview.cpp:522
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Go To"
@@ -2198,134 +2198,134 @@ msgstr "Долучення"
 msgid "Invitation"
 msgstr "Запрошення"
 
-#: search/searchpatternedit.cpp:146
+#: search/searchpatternedit.cpp:159
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Choose or type your own criteria"
 msgstr "Виберіть або вкажіть ваші власні критерії"
 
-#: search/searchpatternedit.cpp:147
+#: search/searchpatternedit.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Choose or type your own criteria"
 msgstr "Виберіть або вкажіть ваші власні критерії"
 
-#: search/searchpatternedit.cpp:584
+#: search/searchpatternedit.cpp:587
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match a&ll of the following"
 msgstr "Відповідає вс&ім наступним"
 
-#: search/searchpatternedit.cpp:585
+#: search/searchpatternedit.cpp:588
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match an&y of the following"
 msgstr "Відповідає б&удь-якому з наступного"
 
-#: search/searchpatternedit.cpp:587
+#: search/searchpatternedit.cpp:590
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match all messages"
 msgstr "Відповідає всім повідомленням"
 
-#: search/searchpatternedit.cpp:598
+#: search/searchpatternedit.cpp:601
 #, kde-format
 msgid "Filter criteria:"
 msgstr "Критерій фільтрування:"
 
-#: search/searchrule/searchrule.cpp:186
+#: search/searchrule/searchrule.cpp:90
 #, kde-format
 msgid "equal"
 msgstr "дорівнює"
 
-#: search/searchrule/searchrule.cpp:189
+#: search/searchrule/searchrule.cpp:93
 #, kde-format
 msgid "not equal"
 msgstr "не дорівнює"
 
-#: search/searchrule/searchrule.cpp:192
+#: search/searchrule/searchrule.cpp:96
 #, kde-format
 msgid "is greater"
 msgstr "більше, ніж"
 
-#: search/searchrule/searchrule.cpp:195
+#: search/searchrule/searchrule.cpp:99
 #, kde-format
 msgid "is less or equal"
 msgstr "менше або дорівнює"
 
-#: search/searchrule/searchrule.cpp:198
+#: search/searchrule/searchrule.cpp:102
 #, kde-format
 msgid "is less"
 msgstr "менше, ніж"
 
-#: search/searchrule/searchrule.cpp:201
+#: search/searchrule/searchrule.cpp:105
 #, kde-format
 msgid "is greater or equal"
 msgstr "більше або дорівнює"
 
-#: search/searchrule/searchrule.cpp:204
+#: search/searchrule/searchrule.cpp:108
 #, kde-format
 msgid "is in addressbook"
 msgstr "є в адресній книзі"
 
-#: search/searchrule/searchrule.cpp:207
+#: search/searchrule/searchrule.cpp:111
 #, kde-format
 msgid "is not in addressbook"
 msgstr "немає в адресній книзі"
 
-#: search/searchrule/searchrule.cpp:210 search/searchrule/searchrule.cpp:213
+#: search/searchrule/searchrule.cpp:114 search/searchrule/searchrule.cpp:117
 #, kde-format
 msgid "is in category"
 msgstr "є в категорії"
 
-#: search/searchrule/searchrule.cpp:216
+#: search/searchrule/searchrule.cpp:120
 #: search/widgethandler/messagerulewidgethandler.cpp:27
 #: search/widgethandler/messagerulewidgethandler.cpp:144
 #, kde-format
 msgid "has an attachment"
 msgstr "має долучення"
 
-#: search/searchrule/searchrule.cpp:219
+#: search/searchrule/searchrule.cpp:123
 #, kde-format
 msgid "has not an attachment"
 msgstr "не містить долучення"
 
-#: search/searchrule/searchrule.cpp:222
+#: search/searchrule/searchrule.cpp:126
 #, kde-format
 msgid "has an invitation"
 msgstr "містить запрошення"
 
-#: search/searchrule/searchrule.cpp:225
+#: search/searchrule/searchrule.cpp:129
 #, kde-format
 msgid "has not an invitation"
 msgstr "не містить запрошення"
 
-#: search/searchrule/searchrule.cpp:228
+#: search/searchrule/searchrule.cpp:132
 #, kde-format
 msgid "start with"
 msgstr "починається з"
 
-#: search/searchrule/searchrule.cpp:231
+#: search/searchrule/searchrule.cpp:135
 #, kde-format
 msgid "not start with"
 msgstr "не починається з"
 
-#: search/searchrule/searchrule.cpp:234
+#: search/searchrule/searchrule.cpp:138
 #, kde-format
 msgid "end with"
 msgstr "закінчується на"
 
-#: search/searchrule/searchrule.cpp:237
+#: search/searchrule/searchrule.cpp:141
 #, kde-format
 msgid "not end with"
 msgstr "не закінчується на"
 
-#: search/searchrule/searchrule.cpp:240
+#: search/searchrule/searchrule.cpp:144
 #, kde-format
 msgid "none"
 msgstr "нічого"
 
-#: search/searchrule/searchrule.cpp:243
+#: search/searchrule/searchrule.cpp:147
 #: search/widgethandler/headersrulerwidgethandler.cpp:23
 #: search/widgethandler/messagerulewidgethandler.cpp:23
 #: search/widgethandler/tagrulewidgethandler.cpp:92
@@ -2334,73 +2334,73 @@ msgstr "нічого"
 msgid "contains"
 msgstr "містить"
 
-#: search/searchrule/searchrule.cpp:246
+#: search/searchrule/searchrule.cpp:150
 #, kde-format
 msgid "not contains"
 msgstr "не містить"
 
-#: search/searchrule/searchrule.cpp:249
+#: search/searchrule/searchrule.cpp:153
 #, kde-format
 msgid "has regexp"
 msgstr "містить формальний вираз"
 
-#: search/searchrule/searchrule.cpp:252
+#: search/searchrule/searchrule.cpp:156
 #, kde-format
 msgid "not regexp"
 msgstr "не є формальним виразом"
 
-#: search/searchrule/searchrule.cpp:266
+#: search/searchrule/searchrule.cpp:269
 #, kde-format
 msgid "size equals not supported"
 msgstr "підтримки рівності розмірів не передбачено"
 
-#: search/searchrule/searchrule.cpp:269
+#: search/searchrule/searchrule.cpp:272
 #, kde-format
 msgid "size not equals not supported"
 msgstr "підтримки нерівності розмірів не передбачено"
 
-#: search/searchrule/searchrule.cpp:302 search/searchrule/searchrule.cpp:410
-#: search/searchrule/searchrule.cpp:493
+#: search/searchrule/searchrule.cpp:305 search/searchrule/searchrule.cpp:413
+#: search/searchrule/searchrule.cpp:496
 #, kde-format
 msgid "\"%1\" is not supported with condition \"%2\""
 msgstr "Підтримки «%1» з умовою «%2» не передбачено"
 
-#: search/searchrule/searchrule.cpp:308
+#: search/searchrule/searchrule.cpp:311
 #, kde-format
 msgid "<status> not implemented/supported"
 msgstr "<status> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:311
+#: search/searchrule/searchrule.cpp:314
 #, kde-format
 msgid "<any header> not implemented/supported"
 msgstr "<any header> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:314
+#: search/searchrule/searchrule.cpp:317
 #, kde-format
 msgid "<contents> not implemented/supported"
 msgstr "<contents> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:317
+#: search/searchrule/searchrule.cpp:320
 #, kde-format
 msgid "<age in days> not implemented/supported"
 msgstr "<age in days> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:320
+#: search/searchrule/searchrule.cpp:323
 #, kde-format
 msgid "<date> not implemented/supported"
 msgstr "<date> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:323
+#: search/searchrule/searchrule.cpp:326
 #, kde-format
 msgid "<recipients> not implemented/supported"
 msgstr "<recipients> не реалізовано або не підтримується"
 
-#: search/searchrule/searchrule.cpp:325
+#: search/searchrule/searchrule.cpp:328
 #, kde-format
 msgid "<Tag> is not supported"
 msgstr "Підтримки <tag> не передбачено"
 
-#: search/searchrule/searchrule.cpp:328
+#: search/searchrule/searchrule.cpp:331
 #, kde-format
 msgid "<message> not implemented/supported"
 msgstr "<message> не реалізовано або не підтримується"
