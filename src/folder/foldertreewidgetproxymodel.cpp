@@ -280,16 +280,10 @@ void FolderTreeWidgetProxyModel::updatePalette()
 
 void FolderTreeWidgetProxyModel::addContentMimeTypeInclusionFilter(const QString &mimeType)
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
-#endif
     d->includedMimeTypes << mimeType;
     d->checker.setWantedMimeTypes(d->includedMimeTypes.values());
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 void FolderTreeWidgetProxyModel::setAccountActivities(Akonadi::AccountActivitiesAbstract *accountActivities)
@@ -306,12 +300,8 @@ void FolderTreeWidgetProxyModel::setAccountActivities(Akonadi::AccountActivities
 
 void FolderTreeWidgetProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 #include "moc_foldertreewidgetproxymodel.cpp"
