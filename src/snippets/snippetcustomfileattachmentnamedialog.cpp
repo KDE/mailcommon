@@ -13,9 +13,10 @@
 
 #include <KLocalizedString>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char mySnippetCustomFileAttachmentNameDialogGroupName[] = "SnippetCustomFileAttachmentNameDialog";
+constexpr auto mySnippetCustomFileAttachmentNameDialogGroupName = "SnippetCustomFileAttachmentNameDialog"_L1;
 }
 using namespace MailCommon;
 SnippetCustomFileAttachmentNameDialog::SnippetCustomFileAttachmentNameDialog(QWidget *parent)
@@ -46,7 +47,7 @@ SnippetCustomFileAttachmentNameDialog::~SnippetCustomFileAttachmentNameDialog() 
 
 void SnippetCustomFileAttachmentNameDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySnippetCustomFileAttachmentNameDialogGroupName), QSize(500, 150));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySnippetCustomFileAttachmentNameDialogGroupName, QSize(500, 150));
 }
 
 QString SnippetCustomFileAttachmentNameDialog::result() const

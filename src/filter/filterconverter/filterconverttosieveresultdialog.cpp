@@ -21,11 +21,12 @@
 #include <QUrl>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterConvertToSieveResultDialogName[] = "FilterConvertToSieveResultDialog";
+constexpr auto myFilterConvertToSieveResultDialogName = "FilterConvertToSieveResultDialog"_L1;
 }
 FilterConvertToSieveResultDialog::FilterConvertToSieveResultDialog(QWidget *parent)
     : QDialog(parent)
@@ -86,7 +87,7 @@ void FilterConvertToSieveResultDialog::setCode(const QString &code)
 
 void FilterConvertToSieveResultDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterConvertToSieveResultDialogName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterConvertToSieveResultDialogName, QSize(500, 300));
 }
 
 #include "moc_filterconverttosieveresultdialog.cpp"

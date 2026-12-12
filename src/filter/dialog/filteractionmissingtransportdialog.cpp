@@ -15,11 +15,12 @@
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
 #include <MailTransport/TransportComboBox>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingTransportDialogGroupName[] = "FilterActionMissingTransportDialog";
+constexpr auto myFilterActionMissingTransportDialogGroupName = "FilterActionMissingTransportDialog"_L1;
 }
 FilterActionMissingTransportDialog::FilterActionMissingTransportDialog(const QString &filtername, QWidget *parent)
     : QDialog(parent)
@@ -54,7 +55,7 @@ FilterActionMissingTransportDialog::~FilterActionMissingTransportDialog() = defa
 
 void FilterActionMissingTransportDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingTransportDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingTransportDialogGroupName, QSize(500, 300));
 }
 
 int FilterActionMissingTransportDialog::selectedTransport() const

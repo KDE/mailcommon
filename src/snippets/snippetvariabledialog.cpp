@@ -18,11 +18,12 @@
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
 #include <TextCustomEditor/PlainTextEditorWidget>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char mySnippetVariableDialogConfigGroupName[] = "SnippetVariableDialog";
+constexpr auto mySnippetVariableDialogConfigGroupName = "SnippetVariableDialog"_L1;
 }
 SnippetVariableDialog::SnippetVariableDialog(const QString &variableName, QMap<QString, QString> *variables, QWidget *parent)
     : QDialog(parent)
@@ -91,7 +92,7 @@ void SnippetVariableDialog::slotAccepted()
 
 void SnippetVariableDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySnippetVariableDialogConfigGroupName), QSize(300, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySnippetVariableDialogConfigGroupName, QSize(300, 350));
 }
 
 #include "moc_snippetvariabledialog.cpp"

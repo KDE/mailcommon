@@ -22,12 +22,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myFilterActionMissingCollectionDialogConfigGroupName[] = "FilterActionMissingCollectionDialog";
+constexpr auto myFilterActionMissingCollectionDialogConfigGroupName = "FilterActionMissingCollectionDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 FilterActionMissingFolderDialog::FilterActionMissingFolderDialog(const Akonadi::Collection::List &list,
                                                                  const QString &filtername,
                                                                  const QString &argStr,
@@ -94,7 +94,7 @@ FilterActionMissingFolderDialog::~FilterActionMissingFolderDialog() = default;
 
 void FilterActionMissingFolderDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingCollectionDialogConfigGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingCollectionDialogConfigGroupName, QSize(500, 300));
 }
 
 void FilterActionMissingFolderDialog::slotFolderChanged(const Akonadi::Collection &col)

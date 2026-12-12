@@ -12,11 +12,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char mySelectThunderbirdFilterFilesDialogGroupName[] = "SelectThunderbirdFilterFilesDialog";
+constexpr auto mySelectThunderbirdFilterFilesDialogGroupName = "SelectThunderbirdFilterFilesDialog"_L1;
 }
 SelectThunderbirdFilterFilesDialog::SelectThunderbirdFilterFilesDialog(const QString &defaultSettingPath, QWidget *parent)
     : QDialog(parent)
@@ -54,7 +55,7 @@ void SelectThunderbirdFilterFilesDialog::setStartDir(const QUrl &url)
 
 void SelectThunderbirdFilterFilesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySelectThunderbirdFilterFilesDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySelectThunderbirdFilterFilesDialogGroupName, QSize(500, 300));
 }
 
 #include "moc_selectthunderbirdfilterfilesdialog.cpp"

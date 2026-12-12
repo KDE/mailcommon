@@ -27,6 +27,7 @@
 #include <QPushButton>
 #include <QShowEvent>
 #include <QVBoxLayout>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 class Q_DECL_HIDDEN MailCommon::FolderSelectionDialog::FolderSelectionDialogPrivate
@@ -241,11 +242,11 @@ void FolderSelectionDialog::setAccountActivities(Akonadi::AccountActivitiesAbstr
     d->folderTreeWidget->setAccountActivities(accountActivities);
 }
 
-static const char myFilterConvertToSieveResultDialogGroupName[] = "FolderSelectionDialog";
+static constexpr auto myFolderSelectionDialogGroupName = "FolderSelectionDialog"_L1;
 
 void FolderSelectionDialog::readConfig()
 {
-    KConfigGroup group(KernelIf->config(), QLatin1StringView(myFilterConvertToSieveResultDialogGroupName));
+    KConfigGroup group(KernelIf->config(), myFolderSelectionDialogGroupName);
 
     const QSize size = group.readEntry("Size", QSize(500, 300));
     if (size.isValid()) {
@@ -272,7 +273,7 @@ void FolderSelectionDialog::readConfig()
 
 void FolderSelectionDialog::writeConfig()
 {
-    KConfigGroup group(KernelIf->config(), QLatin1StringView(myFilterConvertToSieveResultDialogGroupName));
+    KConfigGroup group(KernelIf->config(), myFolderSelectionDialogGroupName);
     group.writeEntry("Size", size());
 
     Akonadi::ETMViewStateSaver saver;

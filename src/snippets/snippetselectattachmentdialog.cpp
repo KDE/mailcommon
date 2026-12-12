@@ -11,9 +11,10 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char mySnippetSelectAttachmentDialogGroupName[] = "SnippetSelectAttachmentDialog";
+constexpr auto mySnippetSelectAttachmentDialogGroupName = "SnippetSelectAttachmentDialog"_L1;
 }
 using namespace MailCommon;
 SnippetSelectAttachmentDialog::SnippetSelectAttachmentDialog(QWidget *parent)
@@ -54,7 +55,7 @@ QStringList SnippetSelectAttachmentDialog::attachments() const
 
 void SnippetSelectAttachmentDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySnippetSelectAttachmentDialogGroupName), QSize(300, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySnippetSelectAttachmentDialogGroupName, QSize(300, 350));
 }
 
 #include "moc_snippetselectattachmentdialog.cpp"

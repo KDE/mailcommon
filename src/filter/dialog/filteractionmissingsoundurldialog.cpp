@@ -13,11 +13,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingSoundUrlDialogGroupName[] = "FilterActionMissingSoundUrlDialog";
+constexpr auto myFilterActionMissingSoundUrlDialogGroupName = "FilterActionMissingSoundUrlDialog"_L1;
 }
 
 FilterActionMissingSoundUrlDialog::FilterActionMissingSoundUrlDialog(const QString &filtername, const QString &argStr, QWidget *parent)
@@ -65,7 +66,7 @@ QString FilterActionMissingSoundUrlDialog::soundUrl() const
 
 void FilterActionMissingSoundUrlDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingSoundUrlDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingSoundUrlDialogGroupName, QSize(500, 300));
 }
 
 #include "moc_filteractionmissingsoundurldialog.cpp"

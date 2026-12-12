@@ -14,11 +14,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingTemplateDialogGroupName[] = "FilterActionMissingTemplateDialog";
+constexpr auto myFilterActionMissingTemplateDialogGroupName = "FilterActionMissingTemplateDialog"_L1;
 }
 FilterActionMissingTemplateDialog::FilterActionMissingTemplateDialog(const QStringList &templateList, const QString &filtername, QWidget *parent)
     : QDialog(parent)
@@ -55,7 +56,7 @@ FilterActionMissingTemplateDialog::~FilterActionMissingTemplateDialog() = defaul
 
 void FilterActionMissingTemplateDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingTemplateDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingTemplateDialogGroupName, QSize(500, 300));
 }
 
 QString FilterActionMissingTemplateDialog::selectedTemplate() const

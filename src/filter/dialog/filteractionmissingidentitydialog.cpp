@@ -16,11 +16,12 @@
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
 #include <KIdentityManagementWidgets/IdentityCombo>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingIdentityDialogConfigGroupName[] = "FilterActionMissingIdentityDialog";
+constexpr auto myFilterActionMissingIdentityDialogConfigGroupName = "FilterActionMissingIdentityDialog"_L1;
 }
 FilterActionMissingIdentityDialog::FilterActionMissingIdentityDialog(const QString &filtername, QWidget *parent)
     : QDialog(parent)
@@ -58,7 +59,7 @@ FilterActionMissingIdentityDialog::~FilterActionMissingIdentityDialog() = defaul
 
 void FilterActionMissingIdentityDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingIdentityDialogConfigGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingIdentityDialogConfigGroupName, QSize(500, 300));
 }
 
 int FilterActionMissingIdentityDialog::selectedIdentity() const

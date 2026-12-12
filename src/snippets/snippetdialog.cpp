@@ -15,11 +15,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char mySnippetDialogConfigGroupName[] = "SnippetDialog";
+constexpr auto mySnippetDialogConfigGroupName = "SnippetDialog"_L1;
 }
 SnippetDialog::SnippetDialog(KActionCollection *actionCollection, bool inGroupMode, QWidget *parent)
     : QDialog(parent)
@@ -55,7 +56,7 @@ SnippetDialog::~SnippetDialog() = default;
 
 void SnippetDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySnippetDialogConfigGroupName), QSize(300, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySnippetDialogConfigGroupName, QSize(300, 350));
 }
 
 void SnippetDialog::slotGroupChanged()

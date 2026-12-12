@@ -15,11 +15,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingAccountDialogConfigGroupName[] = "FilterActionMissingAccountDialog";
+constexpr auto myFilterActionMissingAccountDialogConfigGroupName = "FilterActionMissingAccountDialog"_L1;
 }
 
 FilterActionMissingAccountDialog::FilterActionMissingAccountDialog(const QStringList &accounts, const QString &filtername, QWidget *parent)
@@ -57,7 +58,7 @@ FilterActionMissingAccountDialog::~FilterActionMissingAccountDialog() = default;
 
 void FilterActionMissingAccountDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingAccountDialogConfigGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingAccountDialogConfigGroupName, QSize(500, 300));
 }
 
 QStringList FilterActionMissingAccountDialog::selectedAccounts() const

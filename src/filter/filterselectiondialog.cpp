@@ -15,11 +15,12 @@
 #include <QListWidget>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterSelectionDialogName[] = "FilterSelectionDialog";
+constexpr auto myFilterSelectionDialogName = "FilterSelectionDialog"_L1;
 }
 FilterSelectionDialog::FilterSelectionDialog(QWidget *parent)
     : QDialog(parent)
@@ -70,7 +71,7 @@ void FilterSelectionDialog::reject()
 
 void FilterSelectionDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterSelectionDialogName), QSize(300, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterSelectionDialogName, QSize(300, 350));
 }
 
 void FilterSelectionDialog::setFilters(const QList<MailFilter *> &filters)

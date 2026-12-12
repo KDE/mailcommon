@@ -23,11 +23,12 @@
 #include <QHBoxLayout>
 #include <QListWidget>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myAccountConfigOrderDialogName[] = "AccountConfigOrderDialog";
+constexpr auto myAccountConfigOrderDialogName = "AccountConfigOrderDialog"_L1;
 }
 struct InstanceStruct {
     QString name;
@@ -234,7 +235,7 @@ void AccountConfigOrderDialog::slotOk()
 
 void AccountConfigOrderDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myAccountConfigOrderDialogName), QSize(500, 150));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myAccountConfigOrderDialogName, QSize(500, 150));
 }
 
 #include "moc_accountconfigorderdialog.cpp"

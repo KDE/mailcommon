@@ -18,11 +18,12 @@
 #include <QUrl>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myFilterActionMissingTagDialogGroupName[] = "FilterActionMissingTagDialog";
+constexpr auto myFilterActionMissingTagDialogGroupName = "FilterActionMissingTagDialog"_L1;
 }
 
 FilterActionMissingTagDialog::FilterActionMissingTagDialog(const QMap<QUrl, QString> &tagList,
@@ -82,7 +83,7 @@ FilterActionMissingTagDialog::~FilterActionMissingTagDialog() = default;
 
 void FilterActionMissingTagDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myFilterActionMissingTagDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myFilterActionMissingTagDialogGroupName, QSize(500, 300));
 }
 
 QString FilterActionMissingTagDialog::selectedTag() const

@@ -14,11 +14,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MailCommon;
 namespace
 {
-const char myInvalidFilterDialogName[] = "InvalidFilterDialog";
+constexpr auto myInvalidFilterDialogName = "InvalidFilterDialog"_L1;
 }
 InvalidFilterDialog::InvalidFilterDialog(QWidget *parent)
     : QDialog(parent)
@@ -63,7 +64,7 @@ void InvalidFilterDialog::setInvalidFilters(const QList<InvalidFilterInfo> &lst)
 
 void InvalidFilterDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myInvalidFilterDialogName), QSize(400, 500));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myInvalidFilterDialogName, QSize(400, 500));
 }
 
 #include "moc_invalidfilterdialog.cpp"
