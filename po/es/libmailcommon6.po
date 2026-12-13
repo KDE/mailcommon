@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:15+0000\n"
 "PO-Revision-Date: 2026-08-13 12:23+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -304,13 +304,13 @@ msgstr "&Mostrar columna:"
 msgid "Message format:"
 msgstr "Formato de los mensajes:"
 
-#: filter/dialog/filteractionmissingaccountdialog.cpp:30
+#: filter/dialog/filteractionmissingaccountdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Account"
 msgstr "Seleccionar cuenta"
 
-#: filter/dialog/filteractionmissingaccountdialog.cpp:36
+#: filter/dialog/filteractionmissingaccountdialog.cpp:37
 #, kde-format
 msgid ""
 "Filter account is missing. Please select account to use with filter \"%1\""
@@ -350,13 +350,13 @@ msgstr ""
 "La carpeta de filtro se ha perdido. Seleccione una carpeta para usar con el "
 "filtro «%1»:"
 
-#: filter/dialog/filteractionmissingidentitydialog.cpp:29
+#: filter/dialog/filteractionmissingidentitydialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Identity"
 msgstr "Seleccionar identidad"
 
-#: filter/dialog/filteractionmissingidentitydialog.cpp:35
+#: filter/dialog/filteractionmissingidentitydialog.cpp:36
 #, kde-format
 msgid ""
 "Filter identity is missing. Please select an identity to use with filter "
@@ -365,56 +365,56 @@ msgstr ""
 "La identidad del filtro se ha perdido. Seleccione una identidad para usar "
 "con el filtro «%1»"
 
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:28
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Select sound"
 msgstr "Seleccionar sonido"
 
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:32
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:33
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Sound file was \"%1\"."
 msgstr "El archivo de sonido era «%1»."
 
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:39
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:40
 #, kde-format
 msgid "Sound file is missing. Please select a sound to use with filter \"%1\""
 msgstr ""
 "El archivo de sonido se ha perdido. Seleccione un archivo de sonido para "
 "usar con el filtro «%1»"
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:36
+#: filter/dialog/filteractionmissingtagdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Tag"
 msgstr "Seleccionar etiqueta"
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:39
+#: filter/dialog/filteractionmissingtagdialog.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tag was \"%1\"."
 msgstr "La etiqueta era «%1»."
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:46
+#: filter/dialog/filteractionmissingtagdialog.cpp:47
 #, kde-format
 msgid "Filter tag is missing. Please select a tag to use with filter \"%1\""
 msgstr ""
 "La etiqueta del filtro se ha perdido. Seleccione una etiqueta para usar con "
 "el filtro «%1»"
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:70
+#: filter/dialog/filteractionmissingtagdialog.cpp:71
 #, kde-format
 msgid "Add Tag…"
 msgstr "Añadir etiqueta…"
 
-#: filter/dialog/filteractionmissingtemplatedialog.cpp:28
+#: filter/dialog/filteractionmissingtemplatedialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Template"
 msgstr "Seleccionar plantilla"
 
-#: filter/dialog/filteractionmissingtemplatedialog.cpp:34
+#: filter/dialog/filteractionmissingtemplatedialog.cpp:35
 #, kde-format
 msgid ""
 "Filter template is missing. Please select a template to use with filter "
@@ -423,13 +423,13 @@ msgstr ""
 "La plantilla del filtro se ha perdido. Seleccione una plantilla para usar "
 "con el filtro «%1»"
 
-#: filter/dialog/filteractionmissingtransportdialog.cpp:29
+#: filter/dialog/filteractionmissingtransportdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Transport"
 msgstr "Seleccionar transporte"
 
-#: filter/dialog/filteractionmissingtransportdialog.cpp:35
+#: filter/dialog/filteractionmissingtransportdialog.cpp:36
 #, kde-format
 msgid ""
 "Filter transport is missing. Please select a transport to use with filter "
@@ -438,7 +438,7 @@ msgstr ""
 "El transporte del filtro se ha perdido. Seleccione un transporte para usar "
 "con el filtro «%1»"
 
-#: filter/dialog/selectthunderbirdfilterfilesdialog.cpp:25
+#: filter/dialog/selectthunderbirdfilterfilesdialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Select thunderbird filter files"
@@ -945,29 +945,29 @@ msgstr "Ayuda"
 msgid "You can get specific header when you use %{headername}."
 msgstr "Puede obtener un encabezado específico usando %{headername}."
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:35
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert to Sieve Script"
 msgstr "Convertir a guión Sieve"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:42
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:43
 #, kde-format
 msgid "Save…"
 msgstr "Guardar…"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:65
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Compartir…"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:78
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:79
 #, kde-format
 msgid "Sieve Files (*.siv);;All Files (*)"
 msgstr "Archivos sieve (*.siv);;Todos los archivos (*)"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:79
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert to Script Sieve"
@@ -1050,38 +1050,38 @@ msgctxt "@title:window"
 msgid "Export Filters"
 msgstr "Exportar filtros"
 
-#: filter/filterselectiondialog.cpp:27
+#: filter/filterselectiondialog.cpp:28
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "Seleccionar todo"
 
-#: filter/filterselectiondialog.cpp:28
+#: filter/filterselectiondialog.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "Deseleccionar todo"
 
-#: filter/filterselectiondialog.cpp:32
+#: filter/filterselectiondialog.cpp:33
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Filters"
 msgstr "Seleccionar filtros"
 
-#: filter/filterselectiondialog.cpp:43 filter/kmfilterlistbox.cpp:53
+#: filter/filterselectiondialog.cpp:44 filter/kmfilterlistbox.cpp:53
 #: folder/foldertreewidget.cpp:80
 #, kde-format
 msgctxt "@info Displayed grayed-out inside the textbox, verb to search"
 msgid "Search"
 msgstr "Buscar"
 
-#: filter/invalidfilters/invalidfilterdialog.cpp:28
+#: filter/invalidfilters/invalidfilterdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Filters"
 msgstr "Filtros no válidos"
 
-#: filter/invalidfilters/invalidfilterdialog.cpp:39
+#: filter/invalidfilters/invalidfilterdialog.cpp:40
 #, kde-format
 msgid "Discard"
 msgstr "Descartar"
@@ -1750,25 +1750,25 @@ msgstr "Seleccionar archivo:"
 msgid "Select file from config:"
 msgstr "Seleccionar archivo desde configuración:"
 
-#: folder/accountconfigorderdialog.cpp:56
+#: folder/accountconfigorderdialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Accounts Order"
 msgstr "Editar el orden de las cuentas"
 
-#: folder/accountconfigorderdialog.cpp:73
+#: folder/accountconfigorderdialog.cpp:74
 #, kde-format
 msgctxt "@option:check"
 msgid "Use custom order"
 msgstr "Usar orden personalizado"
 
-#: folder/accountconfigorderdialog.cpp:90
+#: folder/accountconfigorderdialog.cpp:91
 #, kde-format
 msgctxt "Move selected account up."
 msgid "Up"
 msgstr "Subir"
 
-#: folder/accountconfigorderdialog.cpp:98
+#: folder/accountconfigorderdialog.cpp:99
 #, kde-format
 msgctxt "Move selected account down."
 msgid "Down"
@@ -1790,41 +1790,41 @@ msgstr "Carpetas locales"
 msgid "Please select a folder"
 msgstr "Seleccione una carpeta"
 
-#: folder/folderselectiondialog.cpp:64
+#: folder/folderselectiondialog.cpp:65
 #, kde-format
 msgctxt "@action:button"
 msgid "&New Subfolder…"
 msgstr "&Nueva subcarpeta…"
 
-#: folder/folderselectiondialog.cpp:66
+#: folder/folderselectiondialog.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new subfolder under the currently selected folder"
 msgstr "Crear una nueva subcarpeta por debajo de la carpeta seleccionada"
 
-#: folder/folderselectiondialog.cpp:125
+#: folder/folderselectiondialog.cpp:126
 #, kde-format
 msgid "&New Subfolder…"
 msgstr "&Nueva subcarpeta…"
 
-#: folder/folderselectiondialog.cpp:176
+#: folder/folderselectiondialog.cpp:177
 #, kde-format
 msgctxt "@title:window"
 msgid "New Folder"
 msgstr "Nueva carpeta"
 
-#: folder/folderselectiondialog.cpp:176
+#: folder/folderselectiondialog.cpp:177
 #, kde-format
 msgctxt "@label:textbox, name of a thing"
 msgid "Name"
 msgstr "Nombre"
 
-#: folder/folderselectiondialog.cpp:193
+#: folder/folderselectiondialog.cpp:194
 #, kde-format
 msgid "Could not create folder: %1"
 msgstr "No se ha podido crear la carpeta: %1"
 
-#: folder/folderselectiondialog.cpp:193
+#: folder/folderselectiondialog.cpp:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Folder creation failed"
@@ -2688,7 +2688,7 @@ msgstr "Seleccionar adjuntos"
 msgid "…"
 msgstr "…"
 
-#: snippets/snippetcustomfileattachmentnamedialog.cpp:25
+#: snippets/snippetcustomfileattachmentnamedialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Customize File Name Attachment"
@@ -2706,7 +2706,7 @@ msgctxt "@action:button"
 msgid "Insert Variables"
 msgstr "Insertar variables"
 
-#: snippets/snippetselectattachmentdialog.cpp:23
+#: snippets/snippetselectattachmentdialog.cpp:24
 #: snippets/snippetselectattachmentwidget.cpp:52
 #, kde-format
 msgctxt "@title:window"
@@ -2843,25 +2843,25 @@ msgstr "Actualizar"
 msgid "Text Snippets"
 msgstr "Fragmentos de texto"
 
-#: snippets/snippetvariabledialog.cpp:33
+#: snippets/snippetvariabledialog.cpp:34
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Values for Variables"
 msgstr "Introduzca valores para las variables"
 
-#: snippets/snippetvariabledialog.cpp:36
+#: snippets/snippetvariabledialog.cpp:37
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Enter the replacement values for '%1':"
 msgstr "Introduzca los valores de sustitución para «%1»:"
 
-#: snippets/snippetvariabledialog.cpp:41
+#: snippets/snippetvariabledialog.cpp:42
 #, kde-format
 msgctxt "@option:check"
 msgid "Make value &default"
 msgstr "Hacer valor pre&determinado"
 
-#: snippets/snippetvariabledialog.cpp:44
+#: snippets/snippetvariabledialog.cpp:45
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2871,7 +2871,7 @@ msgstr ""
 "Active esto para guardar el valor introducido a la derecha como valor "
 "predeterminado para esta variable"
 
-#: snippets/snippetvariabledialog.cpp:47
+#: snippets/snippetvariabledialog.cpp:48
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""

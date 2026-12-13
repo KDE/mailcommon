@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:15+0000\n"
 "PO-Revision-Date: 2017-12-15 12:38+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -328,14 +328,14 @@ msgid "Message format:"
 msgstr "ознака поруке"
 
 # >> @title:window
-#: filter/dialog/filteractionmissingaccountdialog.cpp:30
+#: filter/dialog/filteractionmissingaccountdialog.cpp:31
 #, fuzzy, kde-format
 #| msgid "Select Account"
 msgctxt "@title:window"
 msgid "Select Account"
 msgstr "Избор налога"
 
-#: filter/dialog/filteractionmissingaccountdialog.cpp:36
+#: filter/dialog/filteractionmissingaccountdialog.cpp:37
 #, kde-format
 msgid ""
 "Filter account is missing. Please select account to use with filter \"%1\""
@@ -379,14 +379,14 @@ msgid ""
 msgstr "Недостаје фасцикла филтера. Изаберите жељену фасциклу за филтер „%1“."
 
 # >> @title:window
-#: filter/dialog/filteractionmissingidentitydialog.cpp:29
+#: filter/dialog/filteractionmissingidentitydialog.cpp:30
 #, fuzzy, kde-format
 #| msgid "Select Identity"
 msgctxt "@title:window"
 msgid "Select Identity"
 msgstr "Избор идентитета"
 
-#: filter/dialog/filteractionmissingidentitydialog.cpp:35
+#: filter/dialog/filteractionmissingidentitydialog.cpp:36
 #, kde-format
 msgid ""
 "Filter identity is missing. Please select an identity to use with filter "
@@ -395,60 +395,60 @@ msgstr ""
 "Недостаје идентитет филтера. Изаберите жељени идентитет за филтер „%1“."
 
 # >> @title:window
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:28
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Select sound"
 msgctxt "@title:window"
 msgid "Select sound"
 msgstr "Избор звука"
 
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:32
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:33
 #, fuzzy, kde-format
 #| msgid "Sound file was \"%1\"."
 msgctxt "@label:textbox"
 msgid "Sound file was \"%1\"."
 msgstr "Фајл звука је „%1“."
 
-#: filter/dialog/filteractionmissingsoundurldialog.cpp:39
+#: filter/dialog/filteractionmissingsoundurldialog.cpp:40
 #, kde-format
 msgid "Sound file is missing. Please select a sound to use with filter \"%1\""
 msgstr "Недостаје фајл звука. Изаберите жељени звук за филтер „%1“."
 
 # >> @title:window
-#: filter/dialog/filteractionmissingtagdialog.cpp:36
+#: filter/dialog/filteractionmissingtagdialog.cpp:37
 #, fuzzy, kde-format
 #| msgid "Select Tag"
 msgctxt "@title:window"
 msgid "Select Tag"
 msgstr "Избор ознаке"
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:39
+#: filter/dialog/filteractionmissingtagdialog.cpp:40
 #, fuzzy, kde-format
 #| msgid "Tag was \"%1\"."
 msgctxt "@label:textbox"
 msgid "Tag was \"%1\"."
 msgstr "Ознака је „%1“."
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:46
+#: filter/dialog/filteractionmissingtagdialog.cpp:47
 #, kde-format
 msgid "Filter tag is missing. Please select a tag to use with filter \"%1\""
 msgstr "Недостаје ознака филтера. Изаберите жељену ознаку за филтер „%1“."
 
-#: filter/dialog/filteractionmissingtagdialog.cpp:70
+#: filter/dialog/filteractionmissingtagdialog.cpp:71
 #, fuzzy, kde-format
 #| msgid "Add Tag"
 msgid "Add Tag…"
 msgstr "Додај ознаку"
 
 # >> @title:window
-#: filter/dialog/filteractionmissingtemplatedialog.cpp:28
+#: filter/dialog/filteractionmissingtemplatedialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Select Template"
 msgctxt "@title:window"
 msgid "Select Template"
 msgstr "Избор шаблона"
 
-#: filter/dialog/filteractionmissingtemplatedialog.cpp:34
+#: filter/dialog/filteractionmissingtemplatedialog.cpp:35
 #, kde-format
 msgid ""
 "Filter template is missing. Please select a template to use with filter "
@@ -456,14 +456,14 @@ msgid ""
 msgstr "Недостаје шаблон филтера. Изаберите жељени шаблон за филтер „%1“."
 
 # >> @title:window
-#: filter/dialog/filteractionmissingtransportdialog.cpp:29
+#: filter/dialog/filteractionmissingtransportdialog.cpp:30
 #, fuzzy, kde-format
 #| msgid "Select Transport"
 msgctxt "@title:window"
 msgid "Select Transport"
 msgstr "Избор транспорта"
 
-#: filter/dialog/filteractionmissingtransportdialog.cpp:35
+#: filter/dialog/filteractionmissingtransportdialog.cpp:36
 #, kde-format
 msgid ""
 "Filter transport is missing. Please select a transport to use with filter "
@@ -471,7 +471,7 @@ msgid ""
 msgstr ""
 "Недостаје транспорт филтера. Изаберите жељени транспорт за филтер „%1“."
 
-#: filter/dialog/selectthunderbirdfilterfilesdialog.cpp:25
+#: filter/dialog/selectthunderbirdfilterfilesdialog.cpp:26
 #, fuzzy, kde-format
 #| msgid "Select thunderbird filter files"
 msgctxt "@title:window"
@@ -990,30 +990,30 @@ msgstr "Помоћ"
 msgid "You can get specific header when you use %{headername}."
 msgstr "Можете да задате одређено заглавље помоћу %{headername}."
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:35
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert to Sieve Script"
 msgstr "Претварање у сито скрипту"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:42
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:43
 #, kde-format
 msgid "Save…"
 msgstr ""
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:65
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:66
 #, fuzzy, kde-format
 #| msgid "Save..."
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Сачувај..."
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:78
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:79
 #, kde-format
 msgid "Sieve Files (*.siv);;All Files (*)"
 msgstr "сито фајлови (*.siv);;сви фајлови (*)"
 
-#: filter/filterconverter/filterconverttosieveresultdialog.cpp:79
+#: filter/filterconverter/filterconverttosieveresultdialog.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert to Script Sieve"
@@ -1110,14 +1110,14 @@ msgctxt "@title:window"
 msgid "Export Filters"
 msgstr "Извоз филтера̂"
 
-#: filter/filterselectiondialog.cpp:27
+#: filter/filterselectiondialog.cpp:28
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "Изабери све"
 
-#: filter/filterselectiondialog.cpp:28
+#: filter/filterselectiondialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Unselect All"
 msgctxt "@action:button"
@@ -1125,28 +1125,28 @@ msgid "Unselect All"
 msgstr "Поништи сав избор"
 
 # >> @title:window
-#: filter/filterselectiondialog.cpp:32
+#: filter/filterselectiondialog.cpp:33
 #, fuzzy, kde-format
 #| msgid "Select Filters"
 msgctxt "@title:window"
 msgid "Select Filters"
 msgstr "Избор филтера̂"
 
-#: filter/filterselectiondialog.cpp:43 filter/kmfilterlistbox.cpp:53
+#: filter/filterselectiondialog.cpp:44 filter/kmfilterlistbox.cpp:53
 #: folder/foldertreewidget.cpp:80
 #, kde-format
 msgctxt "@info Displayed grayed-out inside the textbox, verb to search"
 msgid "Search"
 msgstr "тражи"
 
-#: filter/invalidfilters/invalidfilterdialog.cpp:28
+#: filter/invalidfilters/invalidfilterdialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Invalid Filters"
 msgctxt "@title:window"
 msgid "Invalid Filters"
 msgstr "Лоши филтери"
 
-#: filter/invalidfilters/invalidfilterdialog.cpp:39
+#: filter/invalidfilters/invalidfilterdialog.cpp:40
 #, kde-format
 msgid "Discard"
 msgstr "Одбаци"
@@ -1868,27 +1868,27 @@ msgid "Select file from config:"
 msgstr "Фајла из поставе:"
 
 # >> @title:window
-#: folder/accountconfigorderdialog.cpp:56
+#: folder/accountconfigorderdialog.cpp:57
 #, fuzzy, kde-format
 #| msgid "Edit Accounts Order"
 msgctxt "@title:window"
 msgid "Edit Accounts Order"
 msgstr "Уређивање редоследа налога"
 
-#: folder/accountconfigorderdialog.cpp:73
+#: folder/accountconfigorderdialog.cpp:74
 #, fuzzy, kde-format
 #| msgid "Use custom order"
 msgctxt "@option:check"
 msgid "Use custom order"
 msgstr "Посебан редослед"
 
-#: folder/accountconfigorderdialog.cpp:90
+#: folder/accountconfigorderdialog.cpp:91
 #, kde-format
 msgctxt "Move selected account up."
 msgid "Up"
 msgstr "Горе"
 
-#: folder/accountconfigorderdialog.cpp:98
+#: folder/accountconfigorderdialog.cpp:99
 #, kde-format
 msgctxt "Move selected account down."
 msgid "Down"
@@ -1912,44 +1912,44 @@ msgstr "Локалне фасцикле"
 msgid "Please select a folder"
 msgstr "Изаберите фасциклу"
 
-#: folder/folderselectiondialog.cpp:64
+#: folder/folderselectiondialog.cpp:65
 #, fuzzy, kde-format
 #| msgid "&New Subfolder..."
 msgctxt "@action:button"
 msgid "&New Subfolder…"
 msgstr "&Нова потфасцикла..."
 
-#: folder/folderselectiondialog.cpp:66
+#: folder/folderselectiondialog.cpp:67
 #, fuzzy, kde-format
 #| msgid "Create a new subfolder under the currently selected folder"
 msgctxt "@info:tooltip"
 msgid "Create a new subfolder under the currently selected folder"
 msgstr "Направи нову потфасциклу унутар тренутно изабране фасцикле"
 
-#: folder/folderselectiondialog.cpp:125
+#: folder/folderselectiondialog.cpp:126
 #, fuzzy, kde-format
 #| msgid "&New Subfolder..."
 msgid "&New Subfolder…"
 msgstr "&Нова потфасцикла..."
 
-#: folder/folderselectiondialog.cpp:176
+#: folder/folderselectiondialog.cpp:177
 #, kde-format
 msgctxt "@title:window"
 msgid "New Folder"
 msgstr "Нова фасцикла"
 
-#: folder/folderselectiondialog.cpp:176
+#: folder/folderselectiondialog.cpp:177
 #, kde-format
 msgctxt "@label:textbox, name of a thing"
 msgid "Name"
 msgstr "Име"
 
-#: folder/folderselectiondialog.cpp:193
+#: folder/folderselectiondialog.cpp:194
 #, kde-format
 msgid "Could not create folder: %1"
 msgstr "Не могу да направим фасциклу: %1"
 
-#: folder/folderselectiondialog.cpp:193
+#: folder/folderselectiondialog.cpp:194
 #, fuzzy, kde-format
 #| msgid "Folder creation failed"
 msgctxt "@title:window"
@@ -2861,7 +2861,7 @@ msgstr "Избор налога"
 msgid "…"
 msgstr ""
 
-#: snippets/snippetcustomfileattachmentnamedialog.cpp:25
+#: snippets/snippetcustomfileattachmentnamedialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Customize File Name Attachment"
@@ -2883,7 +2883,7 @@ msgid "Insert Variables"
 msgstr "Унос вредности за променљиве"
 
 # >> @title:window
-#: snippets/snippetselectattachmentdialog.cpp:23
+#: snippets/snippetselectattachmentdialog.cpp:24
 #: snippets/snippetselectattachmentwidget.cpp:52
 #, fuzzy, kde-format
 #| msgid "Select Account"
@@ -3038,28 +3038,28 @@ msgid "Text Snippets"
 msgstr "Уметни исечак"
 
 # >> @title:window
-#: snippets/snippetvariabledialog.cpp:33
+#: snippets/snippetvariabledialog.cpp:34
 #, fuzzy, kde-format
 #| msgid "Enter Values for Variables"
 msgctxt "@title:window"
 msgid "Enter Values for Variables"
 msgstr "Унос вредности за променљиве"
 
-#: snippets/snippetvariabledialog.cpp:36
+#: snippets/snippetvariabledialog.cpp:37
 #, fuzzy, kde-format
 #| msgid "Enter the replacement values for '%1':"
 msgctxt "@label:textbox"
 msgid "Enter the replacement values for '%1':"
 msgstr "Унесите вредност замене за „%1“:"
 
-#: snippets/snippetvariabledialog.cpp:41
+#: snippets/snippetvariabledialog.cpp:42
 #, fuzzy, kde-format
 #| msgid "Make value &default"
 msgctxt "@option:check"
 msgid "Make value &default"
 msgstr "Постави као по&дразумевану"
 
-#: snippets/snippetvariabledialog.cpp:44
+#: snippets/snippetvariabledialog.cpp:45
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -3069,7 +3069,7 @@ msgstr ""
 "Укључите ово да бисте сачували вредност унесену десно као подразумевану за "
 "ову променљиву."
 
-#: snippets/snippetvariabledialog.cpp:47
+#: snippets/snippetvariabledialog.cpp:48
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
