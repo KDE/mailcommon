@@ -9,7 +9,6 @@
 
 #include "mailcommon/searchrule.h"
 #include "mailcommon_export.h"
-#include <KLocalizedString>
 
 #include <QList>
 #include <QString>

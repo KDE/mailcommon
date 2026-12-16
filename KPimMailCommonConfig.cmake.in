@@ -22,15 +22,7 @@ find_dependency(
 )
 
 find_dependency(
-    KPim6PimCommon
-    "@PIMCOMMON_LIB_VERSION@"
-)
-find_dependency(
-    KPim6PimCommonAkonadi
-    "@PIMCOMMON_LIB_VERSION@"
-)
-find_dependency(
-    KF6Completion
+    KF6KIO
     "@KF_MIN_VERSION@"
 )
 
