@@ -5,6 +5,7 @@ set(mailcommon_filter_test_LIBS
     KF6::KIOWidgets
     KPim6::MailTransport
     KF6::SyntaxHighlighting
+    KPim6::AkonadiContactWidgets
     KPim6::MailCommon
 )
 

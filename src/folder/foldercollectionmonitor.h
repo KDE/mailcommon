@@ -8,11 +8,10 @@
 
 #include "mailcommon_export.h"
 
-#include <KIO/Job>
-
 #include <QModelIndex>
 #include <QObject>
 
+class KJob;
 class QAbstractItemModel;
 
 namespace Akonadi
