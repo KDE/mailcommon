@@ -243,6 +243,7 @@ QWidget *FilterActionEncrypt::createParamWidget(QWidget *parent) const
     l->addWidget(chkBox);
 
     auto lbl = new QLabel(w);
+    lbl->setTextFormat(Qt::RichText);
     auto palette = lbl->palette();
     palette.setColor(lbl->foregroundRole(), KColorScheme(QPalette::Normal).foreground(KColorScheme::NegativeText).color());
     lbl->setPalette(palette);

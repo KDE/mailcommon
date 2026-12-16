@@ -84,6 +84,7 @@ QWidget *FilterActionDecrypt::createParamWidget(QWidget *parent) const
     auto l = new QVBoxLayout(w);
 
     auto lbl = new QLabel(w);
+    lbl->setTextFormat(Qt::RichText);
 
     QPalette palette = lbl->palette();
     palette.setColor(lbl->foregroundRole(), KColorScheme(QPalette::Normal).foreground(KColorScheme::NegativeText).color());
