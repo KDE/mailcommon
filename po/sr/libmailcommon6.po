@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2017-12-15 12:38+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -613,12 +613,12 @@ msgstr "Није дефинисана одредишна фасцикла."
 msgid "Decrypt"
 msgstr "Дешифруј"
 
-#: filter/filteractions/filteractiondecrypt.cpp:93
+#: filter/filteractions/filteractiondecrypt.cpp:94
 #, kde-format
 msgid "<b>Warning:</b> Decrypted emails may be uploaded to a server!"
 msgstr "<b>Упозорење:</b> дешифроване поруке могу бити отпремљене на сервер."
 
-#: filter/filteractions/filteractiondecrypt.cpp:95
+#: filter/filteractions/filteractiondecrypt.cpp:96
 #, kde-format
 msgid ""
 "<p>If the email folder that you are filtering into is connected to a remote "
@@ -652,12 +652,12 @@ msgstr "Није нађен ниједан кључ за шифровање."
 msgid "Re-encrypt encrypted emails with this key"
 msgstr "Поново шифруј већ шифроване поруке овим кључем"
 
-#: filter/filteractions/filteractionencrypt.cpp:250
+#: filter/filteractions/filteractionencrypt.cpp:251
 #, kde-format
 msgid "<b>Warning:</b> Seckey necessary to read emails."
 msgstr "<b>Упозорење:</b> тајни кључ неопходан за читање порука."
 
-#: filter/filteractions/filteractionencrypt.cpp:252
+#: filter/filteractions/filteractionencrypt.cpp:253
 #, kde-format
 msgid ""
 "<p>Once an email has been encrypted you will need a crypto setup with your "

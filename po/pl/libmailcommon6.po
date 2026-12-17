@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-01-18 15:46+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -571,12 +571,12 @@ msgstr "Nie wskazano katalogu docelowego."
 msgid "Decrypt"
 msgstr "Odszyfruj"
 
-#: filter/filteractions/filteractiondecrypt.cpp:93
+#: filter/filteractions/filteractiondecrypt.cpp:94
 #, kde-format
 msgid "<b>Warning:</b> Decrypted emails may be uploaded to a server!"
 msgstr "<b>Uwaga:</b> odszyfrowana poczta może zostać wysłana na serwer!"
 
-#: filter/filteractions/filteractiondecrypt.cpp:95
+#: filter/filteractions/filteractiondecrypt.cpp:96
 #, kde-format
 msgid ""
 "<p>If the email folder that you are filtering into is connected to a remote "
@@ -611,12 +611,12 @@ msgstr "Nie wybrano klucza szyfrującego"
 msgid "Re-encrypt encrypted emails with this key"
 msgstr "Zaszyfruj tym kluczem ponownie pocztę szyfrowaną"
 
-#: filter/filteractions/filteractionencrypt.cpp:250
+#: filter/filteractions/filteractionencrypt.cpp:251
 #, kde-format
 msgid "<b>Warning:</b> Seckey necessary to read emails."
 msgstr "<b>Uwaga:</b> Wymagany jest klucz poufny do odczytu poczty."
 
-#: filter/filteractions/filteractionencrypt.cpp:252
+#: filter/filteractions/filteractionencrypt.cpp:253
 #, kde-format
 msgid ""
 "<p>Once an email has been encrypted you will need a crypto setup with your "

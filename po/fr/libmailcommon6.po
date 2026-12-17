@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-08-14 11:49+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -586,14 +586,14 @@ msgstr "Le dossier de destination n'est pas défini."
 msgid "Decrypt"
 msgstr "Déchiffrer"
 
-#: filter/filteractions/filteractiondecrypt.cpp:93
+#: filter/filteractions/filteractiondecrypt.cpp:94
 #, kde-format
 msgid "<b>Warning:</b> Decrypted emails may be uploaded to a server!"
 msgstr ""
 "<b>Avertissement :</b> les messages déchiffrés peuvent être envoyés sur un "
 "serveur !"
 
-#: filter/filteractions/filteractiondecrypt.cpp:95
+#: filter/filteractions/filteractiondecrypt.cpp:96
 #, kde-format
 msgid ""
 "<p>If the email folder that you are filtering into is connected to a remote "
@@ -628,13 +628,13 @@ msgstr "Aucune clé de chiffrement n'a été sélectionnée"
 msgid "Re-encrypt encrypted emails with this key"
 msgstr "Re-chiffrer les messages chiffrés avec cette clé"
 
-#: filter/filteractions/filteractionencrypt.cpp:250
+#: filter/filteractions/filteractionencrypt.cpp:251
 #, kde-format
 msgid "<b>Warning:</b> Seckey necessary to read emails."
 msgstr ""
 "<b>Avertissement :</b> la clé secrète est nécessaire pour lire les courriels."
 
-#: filter/filteractions/filteractionencrypt.cpp:252
+#: filter/filteractions/filteractionencrypt.cpp:253
 #, kde-format
 msgid ""
 "<p>Once an email has been encrypted you will need a crypto setup with your "
