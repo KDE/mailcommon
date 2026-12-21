@@ -97,7 +97,8 @@ bool SearchRuleString::matches(const Akonadi::Item &item) const
     bool logContents = true;
 
     const QByteArray f = field();
-    if (qstricmp(f.constData(), "<tag>") == 0) {
+    const bool isTag = qstricmp(f.constData(), "<tag>") == 0;
+    if (isTag) {
         // port?
         //     const Nepomuk2::Resource res( item.url() );
         //     foreach ( const Nepomuk2::Tag &tag, res.tags() ) {
@@ -126,7 +127,7 @@ bool SearchRuleString::matches(const Akonadi::Item &item) const
                 recipients.append(hdr->asUnicodeString());
             }
         }
-        if (function() == FuncEquals || function() == FuncNotEqual) {
+        if ((function() == FuncEquals || function() == FuncNotEqual) && !recipients.isEmpty()) {
             return std::any_of(recipients.cbegin(), recipients.cend(), [this](const QString &s) {
                 return matchesInternal(s);
             });
@@ -153,7 +154,8 @@ bool SearchRuleString::matches(const Akonadi::Item &item) const
         }
     }
 
-    bool rc = matchesInternal(msgContents);
+    // Tag matching is not implemented: never match, not even for negated rules
+    bool rc = !isTag && matchesInternal(msgContents);
     if (!rc) {
         // Try to search endwith for emails => remove >
         // Bug 455273
@@ -245,7 +247,8 @@ QString SearchRuleString::informationAboutNotValidRules() const
 bool SearchRuleString::matchesInternal(const QString &msgContents) const
 {
     if (msgContents.isEmpty()) {
-        return false;
+        // Empty content contains nothing, so negated rules ("does not contain"…) match it
+        return isNegated();
     }
 
     switch (function()) {
