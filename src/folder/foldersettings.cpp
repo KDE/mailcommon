@@ -119,7 +119,7 @@ bool FolderSettings::isStructural() const
 
 bool FolderSettings::isReadOnly() const
 {
-    return mCollection.rights() & Akonadi::Collection::ReadOnly;
+    return mCollection.isReadOnly();
 }
 
 bool FolderSettings::canDeleteMessages() const

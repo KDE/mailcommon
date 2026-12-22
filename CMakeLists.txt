@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: none
 cmake_minimum_required(VERSION 3.30)
-set(PIM_VERSION "6.9.40")
+set(PIM_VERSION "6.9.41")
 
 project(mailcommon VERSION ${PIM_VERSION})
 # use a different SOVERSION for each minor release because we don't guarantee any ABI stability;
@@ -122,7 +122,7 @@ set(LIBKLEO_VERSION "6.9.40")
 set(PIMCOMMON_LIB_VERSION "6.9.40")
 set(KIDENTITYMANAGERCORE_LIB_VERSION "6.9.40")
 
-set(AKONADI_VERSION "6.9.40")
+set(AKONADI_VERSION "6.9.42")
 set(KTEXTADDONS_MIN_VERSION "2.3.0")
 
 find_package(
