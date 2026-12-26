@@ -11,9 +11,6 @@
 #include "hierarchicalfoldermatcher_p.h"
 #include "kernel/mailkernel.h"
 
-#include <PimCommonAkonadi/ImapAclAttribute>
-
-#include <Akonadi/AttributeFactory>
 #include <Akonadi/EntityMimeTypeFilterModel>
 #include <Akonadi/EntityTreeModel>
 #include <Akonadi/StatisticsProxyModel>
@@ -61,8 +58,6 @@ FolderTreeWidget::FolderTreeWidget(QWidget *parent,
     : QWidget(parent)
     , d(new FolderTreeWidgetPrivate())
 {
-    Akonadi::AttributeFactory::registerAttribute<PimCommon::ImapAclAttribute>();
-
     d->folderTreeView = new FolderTreeView(xmlGuiClient, this, options & ShowUnreadCount);
     d->folderTreeView->showStatisticAnimation(options & ShowCollectionStatisticAnimation);
 
