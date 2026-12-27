@@ -71,6 +71,7 @@ KMFilterDialog::KMFilterDialog(const QList<KActionCollection *> &actionCollectio
     : QDialog(parent)
 {
     setWindowTitle(i18nc("@title:window", "Filter Rules"));
+    setAttribute(Qt::WA_DeleteOnClose);
     auto mainLayout = new QVBoxLayout(this);
 
     auto buttonBox = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel | QDialogButtonBox::Help | QDialogButtonBox::Apply, this);
@@ -335,12 +336,6 @@ KMFilterDialog::KMFilterDialog(const QList<KActionCollection *> &actionCollectio
     // save filters on 'Apply' or 'OK'
     connect(mApplyButton, &QAbstractButton::clicked, this, &KMFilterDialog::slotApply);
 
-    // save dialog size on 'OK'
-    connect(okButton, &QAbstractButton::clicked, this, &KMFilterDialog::slotSaveSize);
-
-    // destruct the dialog on close and Cancel
-    connect(buttonBox->button(QDialogButtonBox::Cancel), &QAbstractButton::clicked, this, &KMFilterDialog::slotFinished);
-
     // disable closing when user wants to continue editing
     connect(mFilterList, &KMFilterListBox::abortClosing, this, &KMFilterDialog::slotDisableAccept);
 
@@ -373,12 +368,13 @@ void KMFilterDialog::createFilter(const QByteArray &field, const QString &value)
 
 void KMFilterDialog::accept()
 {
+    mDoNotClose = false;
+    mFilterList->slotAccepted(); // may set mDoNotClose through abortClosing
     if (mDoNotClose) {
-        mDoNotClose = false; // only abort current close attempt
-    } else {
-        QDialog::accept();
-        slotFinished();
+        return;
     }
+    slotSaveSize();
+    QDialog::accept();
 }
 
 bool KMFilterDialog::event(QEvent *e)
@@ -402,11 +398,6 @@ void KMFilterDialog::slotApply()
 {
     mApplyButton->setEnabled(false);
     mFilterList->slotApplied();
-}
-
-void KMFilterDialog::slotFinished()
-{
-    deleteLater();
 }
 
 void KMFilterDialog::slotFolderChanged(const Akonadi::Collection &collection)
@@ -469,7 +460,6 @@ void KMFilterDialog::slotFetchItemsForFolderDone(KJob *job)
 
 void KMFilterDialog::slotSaveSize()
 {
-    mFilterList->slotAccepted();
     KConfigGroup myGroup(KSharedConfig::openStateConfig(), QStringLiteral("Geometry"));
     myGroup.writeEntry("filterDialogSize", size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)

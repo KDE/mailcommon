@@ -171,11 +171,6 @@ protected Q_SLOTS:
     void slotSaveSize();
 
     /*!
-     * Called when the dialog is closed (finished).
-     */
-    void slotFinished();
-
-    /*!
      * Update the list of accounts shown in the advanced tab.
      */
     void slotUpdateAccountList();
