@@ -41,7 +41,7 @@ bool FilterActionSetIdentity::argsFromStringInteractive(const QString &argsStr, 
             mParameter = dlg->selectedIdentity();
             needUpdate = true;
         } else {
-            mParameter = -1;
+            mParameter = 0;
         }
         delete dlg;
     }
