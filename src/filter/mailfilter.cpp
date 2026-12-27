@@ -759,7 +759,7 @@ QDataStream &MailCommon::operator>>(QDataStream &stream, MailCommon::MailFilter 
     stream >> bEnabled;
 
     filter.mPattern.deserialize(pattern);
-    filter.mShortcut = shortcut;
+    filter.mShortcut = std::move(shortcut);
     filter.bApplyOnInbound = bApplyOnInbound;
     filter.bApplyBeforeOutbound = bApplyBeforeOutbound;
     filter.bApplyOnOutbound = bApplyOnOutbound;
