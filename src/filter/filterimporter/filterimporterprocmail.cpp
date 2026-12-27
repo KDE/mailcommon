@@ -96,16 +96,14 @@ MailCommon::MailFilter *FilterImporterProcmail::parseLine([[maybe_unused]] QText
     } else if (line.startsWith(u'|')) {
         // Shell
         const QString actionName(QStringLiteral("execute"));
-        const QString value(line);
-        createFilterAction(filter, actionName, value);
+        createFilterAction(filter, actionName, line);
     } else if (line.startsWith(u'{')) {
         // Block
     } else if (line.startsWith(u'}')) {
         // End block
     } else {
         const QString actionName(QStringLiteral("transfer"));
-        const QString value(line);
-        createFilterAction(filter, actionName, value);
+        createFilterAction(filter, actionName, line);
         // Folder
     }
 
