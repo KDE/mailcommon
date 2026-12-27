@@ -676,7 +676,7 @@ QDataStream &MailCommon::operator<<(QDataStream &stream, const MailCommon::MailF
     stream << filter.mIdentifier;
     stream << filter.mPattern.serialize();
 
-    stream << filter.mActions.count();
+    stream << static_cast<int>(filter.mActions.count());
     for (const FilterAction *action : filter.mActions) {
         stream << action->name();
         stream << action->argsAsString();
