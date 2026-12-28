@@ -319,6 +319,9 @@ void FolderTreeWidget::applyFilter(const QString &filter)
     HierarchicalFolderMatcher matcher;
     matcher.setFilter(filter, d->entityOrderProxy->filterCaseSensitivity());
     d->entityOrderProxy->setFolderMatcher(matcher);
+    if (!filter.isEmpty()) {
+        d->folderTreeView->expandAll();
+    }
 
     const QAbstractItemModel *const model = d->folderTreeView->model();
     const QModelIndex current = d->folderTreeView->currentIndex();
