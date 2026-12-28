@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:05+0000\n"
+"POT-Creation-Date: 2026-12-28 01:06+0000\n"
 "PO-Revision-Date: 2024-12-15 19:31+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -1088,135 +1088,135 @@ msgctxt "@title:window"
 msgid "Filter Rules"
 msgstr "फ़िल्टर नियम"
 
-#: filter/kmfilterdialog.cpp:91
+#: filter/kmfilterdialog.cpp:92
 #, kde-format
 msgid "Import…"
 msgstr "आयात करना…"
 
-#: filter/kmfilterdialog.cpp:93
+#: filter/kmfilterdialog.cpp:94
 #, kde-format
 msgid "Export…"
 msgstr "निर्यात करना…"
 
-#: filter/kmfilterdialog.cpp:95
+#: filter/kmfilterdialog.cpp:96
 #, kde-format
 msgid "Convert to…"
 msgstr "में बदलो…"
 
-#: filter/kmfilterdialog.cpp:99
+#: filter/kmfilterdialog.cpp:100
 #, kde-format
 msgctxt "@action"
 msgid "KMail filters"
 msgstr "के-मेल फ़िल्टर"
 
-#: filter/kmfilterdialog.cpp:103
+#: filter/kmfilterdialog.cpp:104
 #, kde-format
 msgctxt "@action"
 msgid "Thunderbird filters"
 msgstr "थंडरबर्ड फिल्टर"
 
-#: filter/kmfilterdialog.cpp:107
+#: filter/kmfilterdialog.cpp:108
 #, kde-format
 msgctxt "@action"
 msgid "Evolution filters"
 msgstr "विकास फिल्टर"
 
-#: filter/kmfilterdialog.cpp:111
+#: filter/kmfilterdialog.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Sylpheed filters"
 msgstr "सिल्फीड फिल्टर"
 
-#: filter/kmfilterdialog.cpp:115
+#: filter/kmfilterdialog.cpp:116
 #, kde-format
 msgctxt "@action"
 msgid "Procmail filters"
 msgstr "प्रोकमेल फ़िल्टर"
 
-#: filter/kmfilterdialog.cpp:119
+#: filter/kmfilterdialog.cpp:120
 #, kde-format
 msgctxt "@action"
 msgid "Balsa filters"
 msgstr "बाल्सा फिल्टर"
 
-#: filter/kmfilterdialog.cpp:123
+#: filter/kmfilterdialog.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Claws Mail filters"
 msgstr "पंजे मेल फिल्टर"
 
-#: filter/kmfilterdialog.cpp:127
+#: filter/kmfilterdialog.cpp:128
 #, kde-format
 msgctxt "@action"
 msgid "Icedove Mail filters"
 msgstr "आइसडोव मेल फ़िल्टर"
 
-#: filter/kmfilterdialog.cpp:133
+#: filter/kmfilterdialog.cpp:134
 #, kde-format
 msgctxt "@action"
 msgid "Gmail filters"
 msgstr "जीमेल फ़िल्टर"
 
-#: filter/kmfilterdialog.cpp:141
+#: filter/kmfilterdialog.cpp:142
 #, kde-format
 msgctxt "@action"
 msgid "Sieve script"
 msgstr "छलनी लिपि"
 
-#: filter/kmfilterdialog.cpp:163
+#: filter/kmfilterdialog.cpp:164
 #, kde-format
 msgid "Available Filters"
 msgstr "उपलब्ध फ़िल्टर"
 
-#: filter/kmfilterdialog.cpp:169
+#: filter/kmfilterdialog.cpp:170
 #, kde-format
 msgctxt "General mail filter settings."
 msgid "General"
 msgstr "सामान्य"
 
-#: filter/kmfilterdialog.cpp:173
+#: filter/kmfilterdialog.cpp:174
 #, kde-format
 msgctxt "Advanced mail filter settings."
 msgid "Advanced"
 msgstr "विकसित"
 
-#: filter/kmfilterdialog.cpp:183
+#: filter/kmfilterdialog.cpp:184
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Filter actions:"
 msgstr "फ़िल्टर क्रियाएँ:"
 
-#: filter/kmfilterdialog.cpp:194
+#: filter/kmfilterdialog.cpp:195
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter to incoming messages:"
 msgstr "आने वाले संदेशों पर यह फ़िल्टर लागू करें:"
 
-#: filter/kmfilterdialog.cpp:204
+#: filter/kmfilterdialog.cpp:205
 #, kde-format
 msgctxt "@option:radio"
 msgid "From all accounts"
 msgstr "सभी खातों से"
 
-#: filter/kmfilterdialog.cpp:208
+#: filter/kmfilterdialog.cpp:209
 #, kde-format
 msgctxt "@option:radio"
 msgid "From all but online IMAP accounts"
 msgstr "ऑनलाइन IMAP खातों को छोड़कर सभी से"
 
-#: filter/kmfilterdialog.cpp:212
+#: filter/kmfilterdialog.cpp:213
 #, kde-format
 msgctxt "@option:radio"
 msgid "From selected accounts only"
 msgstr "केवल चयनित खातों से"
 
-#: filter/kmfilterdialog.cpp:220
+#: filter/kmfilterdialog.cpp:221
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter to &sent messages"
 msgstr "इस फ़िल्टर को &भेजे गए संदेशों पर लागू करें"
 
-#: filter/kmfilterdialog.cpp:222
+#: filter/kmfilterdialog.cpp:223
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>after</b> the message is sent and it will "
@@ -1229,13 +1229,13 @@ msgstr ""
 "की आवश्यकता है, तो कृपया &quot;संदेश भेजने <b>से पहले</b> यह फ़िल्टर लागू करें&quot; का "
 "उपयोग करें।</p>"
 
-#: filter/kmfilterdialog.cpp:228
+#: filter/kmfilterdialog.cpp:229
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter &before sending messages"
 msgstr "संदेश भेजने से पहले यह फ़िल्टर लागू करें"
 
-#: filter/kmfilterdialog.cpp:230
+#: filter/kmfilterdialog.cpp:231
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>before</b> the message is sent and it "
@@ -1246,19 +1246,19 @@ msgstr ""
 "और भेजी गई प्रतिलिपि दोनों को प्रभावित करेगा।</p><p> यदि प्राप्तकर्ता की प्रति को भी "
 "संशोधित करने की आवश्यकता हो तो यह आवश्यक है।</p>"
 
-#: filter/kmfilterdialog.cpp:235
+#: filter/kmfilterdialog.cpp:236
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter on manual &filtering"
 msgstr "इस फ़िल्टर को मैन्युअल &फ़िल्टरिंग पर लागू करें"
 
-#: filter/kmfilterdialog.cpp:238
+#: filter/kmfilterdialog.cpp:239
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply this filter on inbound emails in all folders"
 msgstr "सभी फ़ोल्डरों में इनबाउंड ईमेल पर यह फ़िल्टर लागू करें"
 
-#: filter/kmfilterdialog.cpp:240
+#: filter/kmfilterdialog.cpp:241
 #, kde-format
 msgid ""
 "<p>The filter will be applied on inbound emails from all folders belonging "
@@ -1270,59 +1270,59 @@ msgstr ""
 "जाएगा। यह IMAP खातों के साथ स्थानीय फ़िल्टर का उपयोग करते समय उपयोगी है, जहाँ नए ईमेल "
 "पहले से ही सर्वर-साइड फ़िल्टर द्वारा अलग-अलग फ़ोल्डरों में ले जाए जा सकते हैं।</p>"
 
-#: filter/kmfilterdialog.cpp:246
+#: filter/kmfilterdialog.cpp:247
 #, kde-format
 msgctxt "@option:check"
 msgid "If this filter &matches, stop processing here"
 msgstr "यदि यह फ़िल्टर &मैच करता है, तो यहां प्रोसेसिंग रोकें"
 
-#: filter/kmfilterdialog.cpp:249
+#: filter/kmfilterdialog.cpp:250
 #, kde-format
 msgctxt "@option:check"
 msgid "Add this filter to the Apply Filter menu"
 msgstr "इस फ़िल्टर को फ़िल्टर लागू करें मेनू में जोड़ें"
 
-#: filter/kmfilterdialog.cpp:267
+#: filter/kmfilterdialog.cpp:268
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally add this filter to the toolbar"
 msgstr "इसके अतिरिक्त इस फ़िल्टर को टूलबार में जोड़ें"
 
-#: filter/kmfilterdialog.cpp:274
+#: filter/kmfilterdialog.cpp:275
 #, kde-format
 msgid "Shortcut:"
 msgstr "शॉर्टकट:"
 
-#: filter/kmfilterdialog.cpp:280
+#: filter/kmfilterdialog.cpp:281
 #, kde-format
 msgid "Icon for this filter:"
 msgstr "इस फ़िल्टर के लिए चिह्न:"
 
-#: filter/kmfilterdialog.cpp:288
+#: filter/kmfilterdialog.cpp:289
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Run selected filter(s) on: "
 msgstr "चयनित फ़िल्टर को इस पर चलाएँ:"
 
-#: filter/kmfilterdialog.cpp:294
+#: filter/kmfilterdialog.cpp:295
 #, kde-format
 msgctxt "@action:button"
 msgid "Run Now"
 msgstr "अब दौड़े"
 
-#: filter/kmfilterdialog.cpp:421
+#: filter/kmfilterdialog.cpp:412
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply this filter since there are no folders selected."
 msgstr "चूंकि कोई फ़ोल्डर चयनित नहीं है, इसलिए यह फ़िल्टर लागू करने में असमर्थ."
 
-#: filter/kmfilterdialog.cpp:422
+#: filter/kmfilterdialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "No folder selected."
 msgstr "कोई फ़ोल्डर चयनित नहीं."
 
-#: filter/kmfilterdialog.cpp:429
+#: filter/kmfilterdialog.cpp:420
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1332,41 +1332,41 @@ msgstr ""
 "कुछ फ़िल्टर बदले गए हैं और अभी तक सहेजे नहीं गए हैं। उन्हें लागू करने से पहले आपको अपने फ़िल्टर "
 "सहेजने होंगे।"
 
-#: filter/kmfilterdialog.cpp:431 filter/kmfilterdialog.cpp:717
+#: filter/kmfilterdialog.cpp:422 filter/kmfilterdialog.cpp:707
 #, kde-format
 msgctxt "@title:window"
 msgid "Filters changed."
 msgstr "फ़िल्टर बदल दिया गया."
 
-#: filter/kmfilterdialog.cpp:438
+#: filter/kmfilterdialog.cpp:429
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply a filter since there are no filters currently selected."
 msgstr "वर्तमान में कोई फ़िल्टर चयनित नहीं होने के कारण फ़िल्टर लागू करने में असमर्थ."
 
-#: filter/kmfilterdialog.cpp:439
+#: filter/kmfilterdialog.cpp:430
 #, kde-format
 msgctxt "@title:window"
 msgid "No filters selected."
 msgstr "कोई फ़िल्टर चयनित नहीं."
 
-#: filter/kmfilterdialog.cpp:667
+#: filter/kmfilterdialog.cpp:657
 #, kde-format
 msgid "No filter was imported."
 msgstr "कोई फ़िल्टर आयात नहीं किया गया."
 
-#: filter/kmfilterdialog.cpp:678
+#: filter/kmfilterdialog.cpp:668
 #, kde-format
 msgid "Filters which were imported:"
 msgstr "आयातित फ़िल्टर:"
 
-#: filter/kmfilterdialog.cpp:690
+#: filter/kmfilterdialog.cpp:680
 #, fuzzy, kde-format
 #| msgid "Any filter found."
 msgid "No filter found."
 msgstr "कोई फ़िल्टर मिला."
 
-#: filter/kmfilterdialog.cpp:715
+#: filter/kmfilterdialog.cpp:705
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1376,20 +1376,20 @@ msgstr ""
 "कुछ फ़िल्टर बदले गए और अभी तक सहेजे नहीं गए.<br> आपको अपने फ़िल्टर को निर्यात करने से पहले "
 "उन्हें सहेजना होगा."
 
-#: filter/kmfilterdialog.cpp:721
+#: filter/kmfilterdialog.cpp:711
 #, kde-format
 msgid "We cannot convert all KMail filters to sieve scripts but we can try :)"
 msgstr ""
 "हम सभी KMail फ़िल्टरों को सीव स्क्रिप्ट में परिवर्तित नहीं कर सकते, लेकिन हम कोशिश कर "
 "सकते हैं :)"
 
-#: filter/kmfilterdialog.cpp:722 filter/kmfilterdialog.cpp:738
+#: filter/kmfilterdialog.cpp:712 filter/kmfilterdialog.cpp:728
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert KMail filters to sieve scripts"
 msgstr "KMail फ़िल्टर को सीव स्क्रिप्ट में बदलें"
 
-#: filter/kmfilterdialog.cpp:738
+#: filter/kmfilterdialog.cpp:728
 #, kde-format
 msgid "No filters selected."
 msgstr "कोई फ़िल्टर चयनित नहीं."

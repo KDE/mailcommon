@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmailcommon.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:05+0000\n"
+"POT-Creation-Date: 2026-12-28 01:06+0000\n"
 "PO-Revision-Date: 2014-01-31 19:29+0100\n"
 "Last-Translator: Samir Ribić <megaribi@epn.ba>\n"
 "Language-Team: bs <bs@kde.org>\n"
@@ -1188,154 +1188,154 @@ msgctxt "@title:window"
 msgid "Filter Rules"
 msgstr "Pravila filtriranja"
 
-#: filter/kmfilterdialog.cpp:91
+#: filter/kmfilterdialog.cpp:92
 #, fuzzy, kde-format
 #| msgid "Import..."
 msgid "Import…"
 msgstr "Uvezi..."
 
-#: filter/kmfilterdialog.cpp:93
+#: filter/kmfilterdialog.cpp:94
 #, fuzzy, kde-format
 #| msgid "Export..."
 msgid "Export…"
 msgstr "Izvezi..."
 
-#: filter/kmfilterdialog.cpp:95
+#: filter/kmfilterdialog.cpp:96
 #, fuzzy, kde-format
 #| msgid "Convert to..."
 msgid "Convert to…"
 msgstr "Konvertuj u..."
 
-#: filter/kmfilterdialog.cpp:99
+#: filter/kmfilterdialog.cpp:100
 #, fuzzy, kde-format
 #| msgid "KMail filters"
 msgctxt "@action"
 msgid "KMail filters"
 msgstr "KMail filteri"
 
-#: filter/kmfilterdialog.cpp:103
+#: filter/kmfilterdialog.cpp:104
 #, fuzzy, kde-format
 #| msgid "Thunderbird filters"
 msgctxt "@action"
 msgid "Thunderbird filters"
 msgstr "Thunderbird filteri"
 
-#: filter/kmfilterdialog.cpp:107
+#: filter/kmfilterdialog.cpp:108
 #, fuzzy, kde-format
 #| msgid "Evolution filters"
 msgctxt "@action"
 msgid "Evolution filters"
 msgstr "Evulation filteri"
 
-#: filter/kmfilterdialog.cpp:111
+#: filter/kmfilterdialog.cpp:112
 #, fuzzy, kde-format
 #| msgid "Sylpheed filters"
 msgctxt "@action"
 msgid "Sylpheed filters"
 msgstr "Sylpheed filteri"
 
-#: filter/kmfilterdialog.cpp:115
+#: filter/kmfilterdialog.cpp:116
 #, fuzzy, kde-format
 #| msgid "Procmail filters"
 msgctxt "@action"
 msgid "Procmail filters"
 msgstr "Procmail filteri"
 
-#: filter/kmfilterdialog.cpp:119
+#: filter/kmfilterdialog.cpp:120
 #, fuzzy, kde-format
 #| msgid "Balsa filters"
 msgctxt "@action"
 msgid "Balsa filters"
 msgstr "Balsa filteri"
 
-#: filter/kmfilterdialog.cpp:123
+#: filter/kmfilterdialog.cpp:124
 #, fuzzy, kde-format
 #| msgid "Claws Mail filters"
 msgctxt "@action"
 msgid "Claws Mail filters"
 msgstr "Claws Mail filteri"
 
-#: filter/kmfilterdialog.cpp:127
+#: filter/kmfilterdialog.cpp:128
 #, fuzzy, kde-format
 #| msgid "KMail filters"
 msgctxt "@action"
 msgid "Icedove Mail filters"
 msgstr "KMail filteri"
 
-#: filter/kmfilterdialog.cpp:133
+#: filter/kmfilterdialog.cpp:134
 #, fuzzy, kde-format
 #| msgid "KMail filters"
 msgctxt "@action"
 msgid "Gmail filters"
 msgstr "KMail filteri"
 
-#: filter/kmfilterdialog.cpp:141
+#: filter/kmfilterdialog.cpp:142
 #, fuzzy, kde-format
 #| msgid "Sieve script"
 msgctxt "@action"
 msgid "Sieve script"
 msgstr "Filter skripta"
 
-#: filter/kmfilterdialog.cpp:163
+#: filter/kmfilterdialog.cpp:164
 #, kde-format
 msgid "Available Filters"
 msgstr "Dostupni filteri"
 
-#: filter/kmfilterdialog.cpp:169
+#: filter/kmfilterdialog.cpp:170
 #, kde-format
 msgctxt "General mail filter settings."
 msgid "General"
 msgstr "Općenito"
 
-#: filter/kmfilterdialog.cpp:173
+#: filter/kmfilterdialog.cpp:174
 #, kde-format
 msgctxt "Advanced mail filter settings."
 msgid "Advanced"
 msgstr "Napredno"
 
-#: filter/kmfilterdialog.cpp:183
+#: filter/kmfilterdialog.cpp:184
 #, fuzzy, kde-format
 #| msgid "Filter Actions"
 msgctxt "@label:textbox"
 msgid "Filter actions:"
 msgstr "Akcije filtera"
 
-#: filter/kmfilterdialog.cpp:194
+#: filter/kmfilterdialog.cpp:195
 #, fuzzy, kde-format
 #| msgid "Apply this filter to incoming messages:"
 msgctxt "@option:check"
 msgid "Apply this filter to incoming messages:"
 msgstr "Primijeni ovaj filter na dolazeće poruke:"
 
-#: filter/kmfilterdialog.cpp:204
+#: filter/kmfilterdialog.cpp:205
 #, fuzzy, kde-format
 #| msgid "from all accounts"
 msgctxt "@option:radio"
 msgid "From all accounts"
 msgstr "iz svih naloga"
 
-#: filter/kmfilterdialog.cpp:208
+#: filter/kmfilterdialog.cpp:209
 #, fuzzy, kde-format
 #| msgid "from all but online IMAP accounts"
 msgctxt "@option:radio"
 msgid "From all but online IMAP accounts"
 msgstr "iz svih osim IMAP naloga na vezi"
 
-#: filter/kmfilterdialog.cpp:212
+#: filter/kmfilterdialog.cpp:213
 #, fuzzy, kde-format
 #| msgid "from checked accounts only"
 msgctxt "@option:radio"
 msgid "From selected accounts only"
 msgstr "samo iz označenih naloga"
 
-#: filter/kmfilterdialog.cpp:220
+#: filter/kmfilterdialog.cpp:221
 #, fuzzy, kde-format
 #| msgid "Apply this filter to &sent messages"
 msgctxt "@option:check"
 msgid "Apply this filter to &sent messages"
 msgstr "Primijeni ovaj filter na po&slate poruke"
 
-#: filter/kmfilterdialog.cpp:222
+#: filter/kmfilterdialog.cpp:223
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>after</b> the message is sent and it will "
@@ -1348,14 +1348,14 @@ msgstr ""
 "također treba da bude promijenjena, molimo koristite \"Primijenite ovaj "
 "filter<b>prije</b>slanja poruka\".</p>"
 
-#: filter/kmfilterdialog.cpp:228
+#: filter/kmfilterdialog.cpp:229
 #, fuzzy, kde-format
 #| msgid "Apply this filter &before sending messages"
 msgctxt "@option:check"
 msgid "Apply this filter &before sending messages"
 msgstr "Primijeni ovaj filter &prije slanja poruka"
 
-#: filter/kmfilterdialog.cpp:230
+#: filter/kmfilterdialog.cpp:231
 #, kde-format
 msgid ""
 "<p>The filter will be triggered <b>before</b> the message is sent and it "
@@ -1366,21 +1366,21 @@ msgstr ""
 "na lokalnu kopiju i na poslanu kopiju poruke.</p><p>Ovo je potrebno ukoliko "
 "kopija primaoca također treba biti promjenjena.</p>"
 
-#: filter/kmfilterdialog.cpp:235
+#: filter/kmfilterdialog.cpp:236
 #, fuzzy, kde-format
 #| msgid "Apply this filter on manual &filtering"
 msgctxt "@option:check"
 msgid "Apply this filter on manual &filtering"
 msgstr "Primijeni ovaj filter pri ručnom &filtriranju"
 
-#: filter/kmfilterdialog.cpp:238
+#: filter/kmfilterdialog.cpp:239
 #, fuzzy, kde-format
 #| msgid "Apply this filter on manual &filtering"
 msgctxt "@option:check"
 msgid "Apply this filter on inbound emails in all folders"
 msgstr "Primijeni ovaj filter pri ručnom &filtriranju"
 
-#: filter/kmfilterdialog.cpp:240
+#: filter/kmfilterdialog.cpp:241
 #, kde-format
 msgid ""
 "<p>The filter will be applied on inbound emails from all folders belonging "
@@ -1389,65 +1389,65 @@ msgid ""
 "folders by server-side filters.</p>"
 msgstr ""
 
-#: filter/kmfilterdialog.cpp:246
+#: filter/kmfilterdialog.cpp:247
 #, fuzzy, kde-format
 #| msgid "If this filter &matches, stop processing here"
 msgctxt "@option:check"
 msgid "If this filter &matches, stop processing here"
 msgstr "Ako ovaj filter &pogodi, završi obradu ovdje"
 
-#: filter/kmfilterdialog.cpp:249
+#: filter/kmfilterdialog.cpp:250
 #, fuzzy, kde-format
 #| msgid "Add this filter to the Apply Filter menu"
 msgctxt "@option:check"
 msgid "Add this filter to the Apply Filter menu"
 msgstr "Dodaj ovaj filter na meni Primijeni filter"
 
-#: filter/kmfilterdialog.cpp:267
+#: filter/kmfilterdialog.cpp:268
 #, fuzzy, kde-format
 #| msgid "Additionally add this filter to the toolbar"
 msgctxt "@option:check"
 msgid "Additionally add this filter to the toolbar"
 msgstr "Takođe dodaj ovaj filter u traku sa alatom"
 
-#: filter/kmfilterdialog.cpp:274
+#: filter/kmfilterdialog.cpp:275
 #, kde-format
 msgid "Shortcut:"
 msgstr "Prečica:"
 
-#: filter/kmfilterdialog.cpp:280
+#: filter/kmfilterdialog.cpp:281
 #, kde-format
 msgid "Icon for this filter:"
 msgstr "Ikona za ovaj filter:"
 
-#: filter/kmfilterdialog.cpp:288
+#: filter/kmfilterdialog.cpp:289
 #, fuzzy, kde-format
 #| msgid "Run selected filter(s) on: "
 msgctxt "@label:textbox"
 msgid "Run selected filter(s) on: "
 msgstr "Pokrenite izabrane filtere: "
 
-#: filter/kmfilterdialog.cpp:294
+#: filter/kmfilterdialog.cpp:295
 #, fuzzy, kde-format
 #| msgid "Run Now"
 msgctxt "@action:button"
 msgid "Run Now"
 msgstr "Pokreni sada"
 
-#: filter/kmfilterdialog.cpp:421
+#: filter/kmfilterdialog.cpp:412
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply this filter since there are no folders selected."
 msgstr "Nismo u mogućnosti odobriti ovaj filter pošto nema odabranih foldera."
 
-#: filter/kmfilterdialog.cpp:422
+#: filter/kmfilterdialog.cpp:413
 #, fuzzy, kde-format
 #| msgid "No folder selected."
 msgctxt "@title:window"
 msgid "No folder selected."
 msgstr "Nijedna fascikla nije izabrana."
 
-#: filter/kmfilterdialog.cpp:429
+#: filter/kmfilterdialog.cpp:420
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1457,43 +1457,43 @@ msgstr ""
 "Neki filteri su promijeni i jos uvijek nisu sačuvani. Morate spasiti filtere "
 "prije nego sto budu u upotrebi."
 
-#: filter/kmfilterdialog.cpp:431 filter/kmfilterdialog.cpp:717
+#: filter/kmfilterdialog.cpp:422 filter/kmfilterdialog.cpp:707
 #, fuzzy, kde-format
 #| msgid "Filters changed."
 msgctxt "@title:window"
 msgid "Filters changed."
 msgstr "Promjena filtera."
 
-#: filter/kmfilterdialog.cpp:438
+#: filter/kmfilterdialog.cpp:429
 #, kde-format
 msgctxt "@info"
 msgid "Unable to apply a filter since there are no filters currently selected."
 msgstr "Nismo u mogućnosti odobriti ovaj filter pošto nema odabranih foldera."
 
-#: filter/kmfilterdialog.cpp:439
+#: filter/kmfilterdialog.cpp:430
 #, fuzzy, kde-format
 #| msgid "No filters selected."
 msgctxt "@title:window"
 msgid "No filters selected."
 msgstr "Nijedan filter nije izabran."
 
-#: filter/kmfilterdialog.cpp:667
+#: filter/kmfilterdialog.cpp:657
 #, kde-format
 msgid "No filter was imported."
 msgstr "Nema uvezenih filtera"
 
-#: filter/kmfilterdialog.cpp:678
+#: filter/kmfilterdialog.cpp:668
 #, kde-format
 msgid "Filters which were imported:"
 msgstr "Filteri koji su bili uvezeni:"
 
-#: filter/kmfilterdialog.cpp:690
+#: filter/kmfilterdialog.cpp:680
 #, fuzzy, kde-format
 #| msgid "No filter was imported."
 msgid "No filter found."
 msgstr "Nema uvezenih filtera"
 
-#: filter/kmfilterdialog.cpp:715
+#: filter/kmfilterdialog.cpp:705
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -1507,21 +1507,21 @@ msgstr ""
 "Neki filteri su promijenjeni i jos uvijek nisu sačuvani. Morate sačuvati "
 "filtere prije nego oni mogu biti korišteni."
 
-#: filter/kmfilterdialog.cpp:721
+#: filter/kmfilterdialog.cpp:711
 #, kde-format
 msgid "We cannot convert all KMail filters to sieve scripts but we can try :)"
 msgstr ""
 "Ne možemo konvertovati sve KMail filtere u filter skripte ali možemo "
 "pokušati :)"
 
-#: filter/kmfilterdialog.cpp:722 filter/kmfilterdialog.cpp:738
+#: filter/kmfilterdialog.cpp:712 filter/kmfilterdialog.cpp:728
 #, fuzzy, kde-format
 #| msgid "Convert KMail filters to sieve scripts"
 msgctxt "@title:window"
 msgid "Convert KMail filters to sieve scripts"
 msgstr "Konvertuj KMail filtere u filter skripte"
 
-#: filter/kmfilterdialog.cpp:738
+#: filter/kmfilterdialog.cpp:728
 #, kde-format
 msgid "No filters selected."
 msgstr "Nijedan filter nije izabran."
