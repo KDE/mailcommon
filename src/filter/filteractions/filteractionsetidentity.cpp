@@ -16,6 +16,7 @@
 #include <KIdentityManagementWidgets/IdentityCombo>
 
 #include <KLocalizedString>
+#include <KMime/Message>
 #include <QPointer>
 
 using namespace MailCommon;

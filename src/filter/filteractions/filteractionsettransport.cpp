@@ -11,6 +11,7 @@
 #include "mailcommon_debug.h"
 
 #include <KLocalizedString>
+#include <KMime/Message>
 #include <MailTransport/Transport>
 #include <MailTransport/TransportComboBox>
 #include <MailTransport/TransportManager>

@@ -6,6 +6,8 @@
 
 #include "filteractionremoveheadertest.h"
 #include "../filteractions/filteractionremoveheader.h"
+#include <KMime/Message>
+
 #include <QComboBox>
 #include <QTest>
 

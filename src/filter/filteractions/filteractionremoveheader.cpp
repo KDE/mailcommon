@@ -9,6 +9,7 @@
 
 #include <KComboBox>
 #include <KLocalizedString>
+#include <KMime/Message>
 #include <QLineEdit>
 
 using namespace MailCommon;

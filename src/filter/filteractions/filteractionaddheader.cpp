@@ -12,6 +12,7 @@
 #include <KComboBox>
 #include <KLineEdit>
 #include <KLocalizedString>
+#include <KMime/Message>
 
 #include <QComboBox>
 #include <QHBoxLayout>

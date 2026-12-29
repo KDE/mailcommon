@@ -13,6 +13,7 @@
 
 #include <Akonadi/CollectionComboBox>
 #include <Akonadi/TagWidget>
+#include <KMime/Message>
 
 FilterActionAddToAddressBookTest::FilterActionAddToAddressBookTest(QObject *parent)
     : QObject(parent)

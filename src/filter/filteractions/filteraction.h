@@ -7,8 +7,8 @@
 
 #pragma once
 
+#include "mailcommon/searchrule.h"
 #include "mailcommon_export.h"
-#include "searchpattern.h"
 
 #include "mailcommon/itemcontext.h"
 
@@ -16,7 +16,6 @@
 #include <Akonadi/Item>
 
 #include <KMime/MDN>
-#include <KMime/Message>
 
 #include <QObject>
 

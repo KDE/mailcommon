@@ -9,6 +9,7 @@
 #include "filter/itemcontext.h"
 
 #include <KLineEdit>
+#include <KMime/Message>
 #include <QComboBox>
 #include <QLabel>
 #include <QTest>

@@ -8,6 +8,7 @@
 #include "filteractionreplyto.h"
 
 #include <KLocalizedString>
+#include <KMime/Message>
 
 using namespace MailCommon;
 

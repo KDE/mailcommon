@@ -9,7 +9,7 @@
 
 #include "mailcommon_export.h"
 
-#include "mailcommon/filteraction.h"
+#include "mailcommon/itemcontext.h"
 #include "mailcommon/searchpattern.h"
 
 #include <Akonadi/Collection>
@@ -22,6 +22,7 @@ class QDataStream;
 
 namespace MailCommon
 {
+class FilterAction;
 /*!
  * \class MailCommon::MailFilter
  * \inmodule MailCommon

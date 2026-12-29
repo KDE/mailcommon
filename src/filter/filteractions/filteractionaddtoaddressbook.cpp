@@ -16,6 +16,7 @@
 #include <KContacts/Addressee>
 #include <KEmailAddress>
 #include <KLocalizedString>
+#include <KMime/Message>
 
 #include <QGridLayout>
 #include <QLabel>

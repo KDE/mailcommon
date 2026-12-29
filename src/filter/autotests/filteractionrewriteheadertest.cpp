@@ -7,6 +7,7 @@
 #include "filteractionrewriteheadertest.h"
 #include "../filteractions/filteractionrewriteheader.h"
 #include <KLineEdit>
+#include <KMime/Message>
 #include <QComboBox>
 #include <QLabel>
 #include <QTest>

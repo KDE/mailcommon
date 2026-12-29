@@ -6,6 +6,8 @@
 
 #include "filteractiondeletetest.h"
 #include "../filteractions/filteractiondelete.h"
+#include <KMime/Message>
+
 #include <QLabel>
 #include <QTest>
 FilterActionDeleteTest::FilterActionDeleteTest(QObject *parent)

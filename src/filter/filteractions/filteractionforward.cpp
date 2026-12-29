@@ -20,6 +20,7 @@
 #include <KComboBox>
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
+#include <KMime/Message>
 
 #include <QHBoxLayout>
 #include <QLineEdit>

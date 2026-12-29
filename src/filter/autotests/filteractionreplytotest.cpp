@@ -6,6 +6,8 @@
 
 #include "filteractionreplytotest.h"
 #include "../filteractions/filteractionreplyto.h"
+#include <KMime/Message>
+
 #include <QTest>
 #include <QWidget>
 FilterActionReplyToTest::FilterActionReplyToTest(QObject *parent)

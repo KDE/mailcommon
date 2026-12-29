@@ -9,6 +9,7 @@
 
 #include "filteractionwithurl.h"
 #include "mailcommon_private_export.h"
+#include <KMime/Message>
 #include <QList>
 class QTemporaryFile;
 

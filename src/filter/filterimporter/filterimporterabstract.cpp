@@ -5,6 +5,7 @@
 */
 
 #include "filterimporterabstract.h"
+#include "filter/filteractions/filteraction.h"
 #include "filter/filteractions/filteractiondict.h"
 #include "filter/filtermanager.h"
 #include "filter/mailfilter.h"
