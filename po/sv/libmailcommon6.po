@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-08-13 17:17+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -442,23 +442,23 @@ msgstr "Thunderbird-fil (*.dat)"
 msgid "### \"action '%1' not supported\""
 msgstr "### \"åtgärd '%1' stöds inte\""
 
-#: filter/filteractions/filteractionaddheader.cpp:24
+#: filter/filteractions/filteractionaddheader.cpp:25
 #, kde-format
 msgid "Add Header"
 msgstr "Lägg till huvud"
 
-#: filter/filteractions/filteractionaddheader.cpp:76
+#: filter/filteractions/filteractionaddheader.cpp:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With value:"
 msgstr "Med värde:"
 
-#: filter/filteractions/filteractionaddheader.cpp:220
+#: filter/filteractions/filteractionaddheader.cpp:221
 #, kde-format
 msgid "The header name was missing."
 msgstr "Huvudnamnet saknades."
 
-#: filter/filteractions/filteractionaddheader.cpp:226
+#: filter/filteractions/filteractionaddheader.cpp:227
 #, kde-format
 msgid "The header value was missing."
 msgstr "Huvudvärdet saknades."
@@ -473,52 +473,52 @@ msgstr "Lägg till etikett"
 msgid "No tag selected."
 msgstr "Ingen etikett vald."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:36
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
 #, kde-format
 msgid "Add to Address Book"
 msgstr "Lägg till i adressboken"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
 #, kde-format
 msgctxt "Email sender"
 msgid "From"
 msgstr "Från"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
 #, kde-format
 msgctxt "Email recipient"
 msgid "To"
 msgstr "Till"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
 #: search/searchpatternedit.cpp:52
 #, kde-format
 msgid "CC"
 msgstr "Kopia"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:41
 #, kde-format
 msgid "BCC"
 msgstr "Dold kopia"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:43
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:44
 #, kde-format
 msgid "KMail Filter"
 msgstr "Filter i Kmail"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:120
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:121
 #, kde-format
 msgctxt "@label:textbox"
 msgid "with category"
 msgstr "med kategori"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:128
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:129
 #, kde-format
 msgctxt "@label:textbox"
 msgid "in address book"
 msgstr "i adressbok"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:138
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:139
 #, kde-format
 msgid ""
 "This defines the preferred address book.\n"
@@ -528,12 +528,12 @@ msgstr ""
 "Det här definierar adressboken som föredras.\n"
 "Om den inte går att komma åt, återgår filtret till standardadressboken."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:290
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:291
 #, kde-format
 msgid "Header type selected is unknown."
 msgstr "Vald huvudtyp är okänd."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:296
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:297
 #, kde-format
 msgid "No addressbook selected."
 msgstr "Ingen adressbok vald."
@@ -622,52 +622,52 @@ msgstr "Kör kommando"
 msgid "Missing command."
 msgstr "Saknar kommando."
 
-#: filter/filteractions/filteractionforward.cpp:37
+#: filter/filteractions/filteractionforward.cpp:38
 #, kde-format
 msgctxt "Forward directly not with a command"
 msgid "Forward To"
 msgstr "Vidarebefordra till"
 
-#: filter/filteractions/filteractionforward.cpp:93
+#: filter/filteractions/filteractionforward.cpp:94
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The addressee to whom the message will be forwarded."
 msgstr "Adressaten brevet kommer att vidarebefordras till."
 
-#: filter/filteractions/filteractionforward.cpp:94
+#: filter/filteractions/filteractionforward.cpp:95
 #, kde-format
 msgid "The filter will forward the message to the addressee entered here."
 msgstr "Filtret vidarebefordrar brevet till adressaten som skrivs in här."
 
-#: filter/filteractions/filteractionforward.cpp:101
-#: filter/filteractions/filteractionforward.cpp:200
+#: filter/filteractions/filteractionforward.cpp:102
+#: filter/filteractions/filteractionforward.cpp:201
 #, kde-format
 msgid "Default Template"
 msgstr "Standardmall"
 
-#: filter/filteractions/filteractionforward.cpp:112
+#: filter/filteractions/filteractionforward.cpp:113
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The template used when forwarding"
 msgstr "Mallen som används vid vidarebefordran"
 
-#: filter/filteractions/filteractionforward.cpp:113
+#: filter/filteractions/filteractionforward.cpp:114
 #, kde-format
 msgid "Set the forwarding template that will be used with this filter."
 msgstr "Ställ in mallen för vidarebefordran som används med filtret."
 
-#: filter/filteractions/filteractionforward.cpp:228
+#: filter/filteractions/filteractionforward.cpp:229
 #, kde-format
 msgid "Forward to %1 with default template"
 msgstr "Vidarebefordra till %1 med standardmall"
 
-#: filter/filteractions/filteractionforward.cpp:230
+#: filter/filteractions/filteractionforward.cpp:231
 #, kde-format
 msgid "Forward to %1 with template %2"
 msgstr "Vidarebefordra till %1 med mallen %2"
 
-#: filter/filteractions/filteractionforward.cpp:236
-#: filter/filteractions/filteractionreplyto.cpp:47
+#: filter/filteractions/filteractionforward.cpp:237
+#: filter/filteractions/filteractionreplyto.cpp:48
 #, kde-format
 msgid "Email address was not defined."
 msgstr "E-postadressen definierades inte."
@@ -708,43 +708,43 @@ msgstr "Omdirigera till"
 msgid "Email address was missing."
 msgstr "E-postadress saknades."
 
-#: filter/filteractions/filteractionremoveheader.cpp:22
+#: filter/filteractions/filteractionremoveheader.cpp:23
 #, kde-format
 msgid "Remove Header"
 msgstr "Ta bort huvud"
 
-#: filter/filteractions/filteractionremoveheader.cpp:96
+#: filter/filteractions/filteractionremoveheader.cpp:97
 #, kde-format
 msgid "Header name undefined."
 msgstr "Huvudnamn odefinierat."
 
-#: filter/filteractions/filteractionreplyto.cpp:20
+#: filter/filteractions/filteractionreplyto.cpp:21
 #, kde-format
 msgid "Set Reply-To To"
 msgstr "Ange svara till"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:28
+#: filter/filteractions/filteractionrewriteheader.cpp:29
 #, kde-format
 msgid "Rewrite Header"
 msgstr "Skriv om huvud"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:45
+#: filter/filteractions/filteractionrewriteheader.cpp:46
 #, kde-format
 msgid "Header not defined"
 msgstr "Huvud odefinierat"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:51
+#: filter/filteractions/filteractionrewriteheader.cpp:52
 #, kde-format
 msgid "Search string is empty."
 msgstr "Söksträngen är tom."
 
-#: filter/filteractions/filteractionrewriteheader.cpp:110
+#: filter/filteractions/filteractionrewriteheader.cpp:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Replace:"
 msgstr "Ersätt:"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:121
+#: filter/filteractions/filteractionrewriteheader.cpp:122
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With:"
@@ -807,7 +807,7 @@ msgstr "Förfalskad typ odefinierad."
 msgid "Confirm Delivery"
 msgstr "Bekräfta utdelning"
 
-#: filter/filteractions/filteractionsetidentity.cpp:29
+#: filter/filteractions/filteractionsetidentity.cpp:30
 #, kde-format
 msgid "Set Identity To"
 msgstr "Ange identitet till"
@@ -822,12 +822,12 @@ msgstr "Markera som"
 msgid "Status not specified."
 msgstr "Status inte angiven."
 
-#: filter/filteractions/filteractionsettransport.cpp:37
+#: filter/filteractions/filteractionsettransport.cpp:38
 #, kde-format
 msgid "Set Transport To"
 msgstr "Ange överföring till"
 
-#: filter/filteractions/filteractionsettransport.cpp:152
+#: filter/filteractions/filteractionsettransport.cpp:153
 #, kde-format
 msgid "Mail transport not defined."
 msgstr "E-postöverföring odefinierad."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-09-15 14:22+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -429,23 +429,23 @@ msgstr "Thunderbird 檔案 (*.dat)"
 msgid "### \"action '%1' not supported\""
 msgstr "### \"動作 '%1' 不支援\""
 
-#: filter/filteractions/filteractionaddheader.cpp:24
+#: filter/filteractions/filteractionaddheader.cpp:25
 #, kde-format
 msgid "Add Header"
 msgstr "增加標頭"
 
-#: filter/filteractions/filteractionaddheader.cpp:76
+#: filter/filteractions/filteractionaddheader.cpp:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With value:"
 msgstr "值："
 
-#: filter/filteractions/filteractionaddheader.cpp:220
+#: filter/filteractions/filteractionaddheader.cpp:221
 #, kde-format
 msgid "The header name was missing."
 msgstr "標頭名稱遺失。"
 
-#: filter/filteractions/filteractionaddheader.cpp:226
+#: filter/filteractions/filteractionaddheader.cpp:227
 #, kde-format
 msgid "The header value was missing."
 msgstr "標頭值遺失。"
@@ -460,52 +460,52 @@ msgstr "新增標籤"
 msgid "No tag selected."
 msgstr "沒有選擇任何標籤。"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:36
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
 #, kde-format
 msgid "Add to Address Book"
 msgstr "加入通訊錄"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
 #, kde-format
 msgctxt "Email sender"
 msgid "From"
 msgstr "寄件者"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
 #, kde-format
 msgctxt "Email recipient"
 msgid "To"
 msgstr "收件者"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
 #: search/searchpatternedit.cpp:52
 #, kde-format
 msgid "CC"
 msgstr "副本"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:41
 #, kde-format
 msgid "BCC"
 msgstr "密件副本"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:43
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:44
 #, kde-format
 msgid "KMail Filter"
 msgstr "KMail 過濾器"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:120
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:121
 #, kde-format
 msgctxt "@label:textbox"
 msgid "with category"
 msgstr "在分類"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:128
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:129
 #, kde-format
 msgctxt "@label:textbox"
 msgid "in address book"
 msgstr "在通訊錄內"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:138
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:139
 #, kde-format
 msgid ""
 "This defines the preferred address book.\n"
@@ -515,12 +515,12 @@ msgstr ""
 "此選項定義偏好的通訊錄。\n"
 "若其無法存取，則過濾器會改成使用預設的通訊錄。"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:290
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:291
 #, kde-format
 msgid "Header type selected is unknown."
 msgstr "選取的標頭型態未知。"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:296
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:297
 #, kde-format
 msgid "No addressbook selected."
 msgstr "沒有選取任何通訊錄。"
@@ -608,52 +608,52 @@ msgstr "執行命令"
 msgid "Missing command."
 msgstr "缺乏指令。"
 
-#: filter/filteractions/filteractionforward.cpp:37
+#: filter/filteractions/filteractionforward.cpp:38
 #, kde-format
 msgctxt "Forward directly not with a command"
 msgid "Forward To"
 msgstr "轉寄至"
 
-#: filter/filteractions/filteractionforward.cpp:93
+#: filter/filteractions/filteractionforward.cpp:94
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The addressee to whom the message will be forwarded."
 msgstr "要轉寄信件的地址。"
 
-#: filter/filteractions/filteractionforward.cpp:94
+#: filter/filteractions/filteractionforward.cpp:95
 #, kde-format
 msgid "The filter will forward the message to the addressee entered here."
 msgstr "此過濾器會將信件轉寄到在此輸入的電子郵件地址。"
 
-#: filter/filteractions/filteractionforward.cpp:101
-#: filter/filteractions/filteractionforward.cpp:200
+#: filter/filteractions/filteractionforward.cpp:102
+#: filter/filteractions/filteractionforward.cpp:201
 #, kde-format
 msgid "Default Template"
 msgstr "預設樣本"
 
-#: filter/filteractions/filteractionforward.cpp:112
+#: filter/filteractions/filteractionforward.cpp:113
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The template used when forwarding"
 msgstr "用於轉寄信件的樣本"
 
-#: filter/filteractions/filteractionforward.cpp:113
+#: filter/filteractions/filteractionforward.cpp:114
 #, kde-format
 msgid "Set the forwarding template that will be used with this filter."
 msgstr "設定此過濾器使用的轉寄樣本。"
 
-#: filter/filteractions/filteractionforward.cpp:228
+#: filter/filteractions/filteractionforward.cpp:229
 #, kde-format
 msgid "Forward to %1 with default template"
 msgstr "以預設樣本轉寄給 %1"
 
-#: filter/filteractions/filteractionforward.cpp:230
+#: filter/filteractions/filteractionforward.cpp:231
 #, kde-format
 msgid "Forward to %1 with template %2"
 msgstr "以樣本 %2 轉寄給 %1"
 
-#: filter/filteractions/filteractionforward.cpp:236
-#: filter/filteractions/filteractionreplyto.cpp:47
+#: filter/filteractions/filteractionforward.cpp:237
+#: filter/filteractions/filteractionreplyto.cpp:48
 #, kde-format
 msgid "Email address was not defined."
 msgstr "電子郵件地址未定義。"
@@ -694,43 +694,43 @@ msgstr "導向至"
 msgid "Email address was missing."
 msgstr "遺失電子郵件地址。"
 
-#: filter/filteractions/filteractionremoveheader.cpp:22
+#: filter/filteractions/filteractionremoveheader.cpp:23
 #, kde-format
 msgid "Remove Header"
 msgstr "移除標頭"
 
-#: filter/filteractions/filteractionremoveheader.cpp:96
+#: filter/filteractions/filteractionremoveheader.cpp:97
 #, kde-format
 msgid "Header name undefined."
 msgstr "標頭名稱未定義。"
 
-#: filter/filteractions/filteractionreplyto.cpp:20
+#: filter/filteractions/filteractionreplyto.cpp:21
 #, kde-format
 msgid "Set Reply-To To"
 msgstr "設定「回覆地址」欄位"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:28
+#: filter/filteractions/filteractionrewriteheader.cpp:29
 #, kde-format
 msgid "Rewrite Header"
 msgstr "重寫標頭"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:45
+#: filter/filteractions/filteractionrewriteheader.cpp:46
 #, kde-format
 msgid "Header not defined"
 msgstr "標頭未定義"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:51
+#: filter/filteractions/filteractionrewriteheader.cpp:52
 #, kde-format
 msgid "Search string is empty."
 msgstr "搜尋字串是空的。"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:110
+#: filter/filteractions/filteractionrewriteheader.cpp:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Replace:"
 msgstr "取代："
 
-#: filter/filteractions/filteractionrewriteheader.cpp:121
+#: filter/filteractions/filteractionrewriteheader.cpp:122
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With:"
@@ -793,7 +793,7 @@ msgstr "假型態未定義。"
 msgid "Confirm Delivery"
 msgstr "確認送達"
 
-#: filter/filteractions/filteractionsetidentity.cpp:29
+#: filter/filteractions/filteractionsetidentity.cpp:30
 #, kde-format
 msgid "Set Identity To"
 msgstr "設定身份欄位"
@@ -808,12 +808,12 @@ msgstr "標示成"
 msgid "Status not specified."
 msgstr "狀態未指定。"
 
-#: filter/filteractions/filteractionsettransport.cpp:37
+#: filter/filteractions/filteractionsettransport.cpp:38
 #, kde-format
 msgid "Set Transport To"
 msgstr "設定發信帳號為"
 
-#: filter/filteractions/filteractionsettransport.cpp:152
+#: filter/filteractions/filteractionsettransport.cpp:153
 #, kde-format
 msgid "Mail transport not defined."
 msgstr "郵件傳送未定義。"

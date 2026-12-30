@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-06-15 16:27+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -474,24 +474,24 @@ msgstr "Filtre Thunderbird"
 msgid "### \"action '%1' not supported\""
 msgstr ""
 
-#: filter/filteractions/filteractionaddheader.cpp:24
+#: filter/filteractions/filteractionaddheader.cpp:25
 #, kde-format
 msgid "Add Header"
 msgstr "Adaugă antetul"
 
-#: filter/filteractions/filteractionaddheader.cpp:76
+#: filter/filteractions/filteractionaddheader.cpp:77
 #, fuzzy, kde-format
 #| msgid "With value:"
 msgctxt "@label:textbox"
 msgid "With value:"
 msgstr "Cu valoarea:"
 
-#: filter/filteractions/filteractionaddheader.cpp:220
+#: filter/filteractions/filteractionaddheader.cpp:221
 #, kde-format
 msgid "The header name was missing."
 msgstr ""
 
-#: filter/filteractions/filteractionaddheader.cpp:226
+#: filter/filteractions/filteractionaddheader.cpp:227
 #, kde-format
 msgid "The header value was missing."
 msgstr ""
@@ -507,54 +507,54 @@ msgstr "Adaugă marcaj"
 msgid "No tag selected."
 msgstr "Niciun filtru ales."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:36
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
 #, kde-format
 msgid "Add to Address Book"
 msgstr "Adaugă în cartea de adrese"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
 #, kde-format
 msgctxt "Email sender"
 msgid "From"
 msgstr "De la"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
 #, kde-format
 msgctxt "Email recipient"
 msgid "To"
 msgstr "Către"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
 #: search/searchpatternedit.cpp:52
 #, kde-format
 msgid "CC"
 msgstr "Copie"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:41
 #, kde-format
 msgid "BCC"
 msgstr "Copie oarbă"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:43
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:44
 #, kde-format
 msgid "KMail Filter"
 msgstr "Filtru KMail"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:120
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:121
 #, fuzzy, kde-format
 #| msgid "with category"
 msgctxt "@label:textbox"
 msgid "with category"
 msgstr "cu categoria"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:128
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:129
 #, fuzzy, kde-format
 #| msgid "in address book"
 msgctxt "@label:textbox"
 msgid "in address book"
 msgstr "în cartea de adrese"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:138
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:139
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>This defines the preferred address book.<br />If it is not accessible, "
@@ -567,12 +567,12 @@ msgstr ""
 "<p>Aceasta stabilește cartea de adrese preferată.<br />Dacă nu e accesibilă, "
 "filtrul va trece la cartea de adrese implicită.</p>"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:290
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:291
 #, kde-format
 msgid "Header type selected is unknown."
 msgstr ""
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:296
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:297
 #, fuzzy, kde-format
 #| msgid "No folder selected."
 msgid "No addressbook selected."
@@ -657,54 +657,54 @@ msgstr "Execută comanda"
 msgid "Missing command."
 msgstr ""
 
-#: filter/filteractions/filteractionforward.cpp:37
+#: filter/filteractions/filteractionforward.cpp:38
 #, kde-format
 msgctxt "Forward directly not with a command"
 msgid "Forward To"
 msgstr "Înaintează către"
 
-#: filter/filteractions/filteractionforward.cpp:93
+#: filter/filteractions/filteractionforward.cpp:94
 #, fuzzy, kde-format
 #| msgid "The addressee to whom the message will be forwarded."
 msgctxt "@info:tooltip"
 msgid "The addressee to whom the message will be forwarded."
 msgstr "Destinatarul căruia îi va fi înaintat mesajul"
 
-#: filter/filteractions/filteractionforward.cpp:94
+#: filter/filteractions/filteractionforward.cpp:95
 #, kde-format
 msgid "The filter will forward the message to the addressee entered here."
 msgstr "Filtrul va înainta mesajul către destinatarul introdus aici."
 
-#: filter/filteractions/filteractionforward.cpp:101
-#: filter/filteractions/filteractionforward.cpp:200
+#: filter/filteractions/filteractionforward.cpp:102
+#: filter/filteractions/filteractionforward.cpp:201
 #, kde-format
 msgid "Default Template"
 msgstr "Șablon implicit"
 
-#: filter/filteractions/filteractionforward.cpp:112
+#: filter/filteractions/filteractionforward.cpp:113
 #, fuzzy, kde-format
 #| msgid "The template used when forwarding"
 msgctxt "@info:tooltip"
 msgid "The template used when forwarding"
 msgstr "Șablonul utilizat la înaintare"
 
-#: filter/filteractions/filteractionforward.cpp:113
+#: filter/filteractions/filteractionforward.cpp:114
 #, kde-format
 msgid "Set the forwarding template that will be used with this filter."
 msgstr "Stabiliți șablonul de înaintare ce va fi utiilzat cu acest filtru."
 
-#: filter/filteractions/filteractionforward.cpp:228
+#: filter/filteractions/filteractionforward.cpp:229
 #, kde-format
 msgid "Forward to %1 with default template"
 msgstr "Înaintează către %1 cu șablon implicit"
 
-#: filter/filteractions/filteractionforward.cpp:230
+#: filter/filteractions/filteractionforward.cpp:231
 #, kde-format
 msgid "Forward to %1 with template %2"
 msgstr "Înaintează către %1 cu șablonul %2"
 
-#: filter/filteractions/filteractionforward.cpp:236
-#: filter/filteractions/filteractionreplyto.cpp:47
+#: filter/filteractions/filteractionforward.cpp:237
+#: filter/filteractions/filteractionreplyto.cpp:48
 #, kde-format
 msgid "Email address was not defined."
 msgstr ""
@@ -748,45 +748,45 @@ msgstr "Redirectează către"
 msgid "Email address was missing."
 msgstr ""
 
-#: filter/filteractions/filteractionremoveheader.cpp:22
+#: filter/filteractions/filteractionremoveheader.cpp:23
 #, kde-format
 msgid "Remove Header"
 msgstr "Șterge antetul"
 
-#: filter/filteractions/filteractionremoveheader.cpp:96
+#: filter/filteractions/filteractionremoveheader.cpp:97
 #, kde-format
 msgid "Header name undefined."
 msgstr ""
 
-#: filter/filteractions/filteractionreplyto.cpp:20
+#: filter/filteractions/filteractionreplyto.cpp:21
 #, kde-format
 msgid "Set Reply-To To"
 msgstr "Stabilește „Răspunde la” la"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:28
+#: filter/filteractions/filteractionrewriteheader.cpp:29
 #, kde-format
 msgid "Rewrite Header"
 msgstr "Rescrie antetul"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:45
+#: filter/filteractions/filteractionrewriteheader.cpp:46
 #, fuzzy, kde-format
 #| msgid "Sound file was \"%1\"."
 msgid "Header not defined"
 msgstr "Fișierul de sunet era „%1”."
 
-#: filter/filteractions/filteractionrewriteheader.cpp:51
+#: filter/filteractions/filteractionrewriteheader.cpp:52
 #, kde-format
 msgid "Search string is empty."
 msgstr ""
 
-#: filter/filteractions/filteractionrewriteheader.cpp:110
+#: filter/filteractions/filteractionrewriteheader.cpp:111
 #, fuzzy, kde-format
 #| msgid "Replace:"
 msgctxt "@label:textbox"
 msgid "Replace:"
 msgstr "Înlocuiește:"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:121
+#: filter/filteractions/filteractionrewriteheader.cpp:122
 #, fuzzy, kde-format
 #| msgid "With:"
 msgctxt "@label:textbox"
@@ -850,7 +850,7 @@ msgstr ""
 msgid "Confirm Delivery"
 msgstr "Confirmă livrarea"
 
-#: filter/filteractions/filteractionsetidentity.cpp:29
+#: filter/filteractions/filteractionsetidentity.cpp:30
 #, kde-format
 msgid "Set Identity To"
 msgstr "Stabilește identitatea la"
@@ -865,12 +865,12 @@ msgstr "Marchează ca"
 msgid "Status not specified."
 msgstr ""
 
-#: filter/filteractions/filteractionsettransport.cpp:37
+#: filter/filteractions/filteractionsettransport.cpp:38
 #, kde-format
 msgid "Set Transport To"
 msgstr "Stabilește transportul la"
 
-#: filter/filteractions/filteractionsettransport.cpp:152
+#: filter/filteractions/filteractionsettransport.cpp:153
 #, fuzzy, kde-format
 #| msgid "Sound file was \"%1\"."
 msgid "Mail transport not defined."

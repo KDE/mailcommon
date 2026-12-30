@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mailcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-12-20 12:41+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -448,23 +448,23 @@ msgstr "„Thunderbird“ datne (*.dat)"
 msgid "### \"action '%1' not supported\""
 msgstr "### „darbība „%1“ nav atbalstīta“"
 
-#: filter/filteractions/filteractionaddheader.cpp:24
+#: filter/filteractions/filteractionaddheader.cpp:25
 #, kde-format
 msgid "Add Header"
 msgstr "Pievienot galveni"
 
-#: filter/filteractions/filteractionaddheader.cpp:76
+#: filter/filteractions/filteractionaddheader.cpp:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With value:"
 msgstr "Ar vērtību:"
 
-#: filter/filteractions/filteractionaddheader.cpp:220
+#: filter/filteractions/filteractionaddheader.cpp:221
 #, kde-format
 msgid "The header name was missing."
 msgstr "Trūkst galvenes nosaukuma."
 
-#: filter/filteractions/filteractionaddheader.cpp:226
+#: filter/filteractions/filteractionaddheader.cpp:227
 #, kde-format
 msgid "The header value was missing."
 msgstr "Trūkst galvenes vērtības."
@@ -479,52 +479,52 @@ msgstr "Pievienot birku"
 msgid "No tag selected."
 msgstr "Neviena birka nav atlasīta."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:36
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
 #, kde-format
 msgid "Add to Address Book"
 msgstr "Pievienot adrešu grāmatai"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:37
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
 #, kde-format
 msgctxt "Email sender"
 msgid "From"
 msgstr "No"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:38
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
 #, kde-format
 msgctxt "Email recipient"
 msgid "To"
 msgstr "Kam"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:39
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
 #: search/searchpatternedit.cpp:52
 #, kde-format
 msgid "CC"
 msgstr "CC"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:40
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:41
 #, kde-format
 msgid "BCC"
 msgstr "BCC"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:43
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:44
 #, kde-format
 msgid "KMail Filter"
 msgstr "„KMail“ filtrs"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:120
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:121
 #, kde-format
 msgctxt "@label:textbox"
 msgid "with category"
 msgstr "ar kategoriju"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:128
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:129
 #, kde-format
 msgctxt "@label:textbox"
 msgid "in address book"
 msgstr "adrešu grāmatā"
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:138
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:139
 #, kde-format
 msgid ""
 "This defines the preferred address book.\n"
@@ -534,12 +534,12 @@ msgstr ""
 "Tas nosaka vēlamo adrešu grāmatu.\n"
 "Ja tā nebūs pieejama, filtrs izmantos noklusējuma adrešu grāmatu."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:290
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:291
 #, kde-format
 msgid "Header type selected is unknown."
 msgstr "Atlasītais galvenes tips nav zināms."
 
-#: filter/filteractions/filteractionaddtoaddressbook.cpp:296
+#: filter/filteractions/filteractionaddtoaddressbook.cpp:297
 #, kde-format
 msgid "No addressbook selected."
 msgstr "Nav atlasīta neviena adrešu grāmata."
@@ -632,52 +632,52 @@ msgstr "Izpildīt komandu"
 msgid "Missing command."
 msgstr "Trūkst komandas."
 
-#: filter/filteractions/filteractionforward.cpp:37
+#: filter/filteractions/filteractionforward.cpp:38
 #, kde-format
 msgctxt "Forward directly not with a command"
 msgid "Forward To"
 msgstr "Pārsūtīt uz"
 
-#: filter/filteractions/filteractionforward.cpp:93
+#: filter/filteractions/filteractionforward.cpp:94
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The addressee to whom the message will be forwarded."
 msgstr "Adresāts, kuram vēstule tiks pārsūtīta."
 
-#: filter/filteractions/filteractionforward.cpp:94
+#: filter/filteractions/filteractionforward.cpp:95
 #, kde-format
 msgid "The filter will forward the message to the addressee entered here."
 msgstr "Filtrs pārsūtīs vēstuli šeit norādītajam adresātam."
 
-#: filter/filteractions/filteractionforward.cpp:101
-#: filter/filteractions/filteractionforward.cpp:200
+#: filter/filteractions/filteractionforward.cpp:102
+#: filter/filteractions/filteractionforward.cpp:201
 #, kde-format
 msgid "Default Template"
 msgstr "Noklusējuma veidne"
 
-#: filter/filteractions/filteractionforward.cpp:112
+#: filter/filteractions/filteractionforward.cpp:113
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The template used when forwarding"
 msgstr "Pārsūtīšanai izmantotā veidne"
 
-#: filter/filteractions/filteractionforward.cpp:113
+#: filter/filteractions/filteractionforward.cpp:114
 #, kde-format
 msgid "Set the forwarding template that will be used with this filter."
 msgstr "Norādiet pārsūtīšanas veidni, ko izmantot šim filtram."
 
-#: filter/filteractions/filteractionforward.cpp:228
+#: filter/filteractions/filteractionforward.cpp:229
 #, kde-format
 msgid "Forward to %1 with default template"
 msgstr "Pārsūtīt uz „%1“ ar noklusējuma veidni"
 
-#: filter/filteractions/filteractionforward.cpp:230
+#: filter/filteractions/filteractionforward.cpp:231
 #, kde-format
 msgid "Forward to %1 with template %2"
 msgstr "Pārsūtīt uz „%1“ ar veidni „%2“"
 
-#: filter/filteractions/filteractionforward.cpp:236
-#: filter/filteractions/filteractionreplyto.cpp:47
+#: filter/filteractions/filteractionforward.cpp:237
+#: filter/filteractions/filteractionreplyto.cpp:48
 #, kde-format
 msgid "Email address was not defined."
 msgstr "E-pasta adrese nav definēta."
@@ -718,43 +718,43 @@ msgstr "Pāradresēt uz"
 msgid "Email address was missing."
 msgstr "Trūkst e-pasta adreses."
 
-#: filter/filteractions/filteractionremoveheader.cpp:22
+#: filter/filteractions/filteractionremoveheader.cpp:23
 #, kde-format
 msgid "Remove Header"
 msgstr "Noņemt galveni"
 
-#: filter/filteractions/filteractionremoveheader.cpp:96
+#: filter/filteractions/filteractionremoveheader.cpp:97
 #, kde-format
 msgid "Header name undefined."
 msgstr "Galvenes nosaukums nav definēts."
 
-#: filter/filteractions/filteractionreplyto.cpp:20
+#: filter/filteractions/filteractionreplyto.cpp:21
 #, kde-format
 msgid "Set Reply-To To"
 msgstr "Iestatīt „Reply-To“ uz"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:28
+#: filter/filteractions/filteractionrewriteheader.cpp:29
 #, kde-format
 msgid "Rewrite Header"
 msgstr "Pārrakstīt galveni"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:45
+#: filter/filteractions/filteractionrewriteheader.cpp:46
 #, kde-format
 msgid "Header not defined"
 msgstr "Galvene nav definēta"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:51
+#: filter/filteractions/filteractionrewriteheader.cpp:52
 #, kde-format
 msgid "Search string is empty."
 msgstr "Meklēšanas teksts ir tukšs."
 
-#: filter/filteractions/filteractionrewriteheader.cpp:110
+#: filter/filteractions/filteractionrewriteheader.cpp:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Replace:"
 msgstr "Aizstāt:"
 
-#: filter/filteractions/filteractionrewriteheader.cpp:121
+#: filter/filteractions/filteractionrewriteheader.cpp:122
 #, kde-format
 msgctxt "@label:textbox"
 msgid "With:"
@@ -817,7 +817,7 @@ msgstr "Viltojuma tips nav definēts."
 msgid "Confirm Delivery"
 msgstr "Apstiprināt piegādi"
 
-#: filter/filteractions/filteractionsetidentity.cpp:29
+#: filter/filteractions/filteractionsetidentity.cpp:30
 #, kde-format
 msgid "Set Identity To"
 msgstr "Iestatīt identitāti uz"
@@ -832,12 +832,12 @@ msgstr "Atzīmēt kā"
 msgid "Status not specified."
 msgstr "Statuss nav norādīts."
 
-#: filter/filteractions/filteractionsettransport.cpp:37
+#: filter/filteractions/filteractionsettransport.cpp:38
 #, kde-format
 msgid "Set Transport To"
 msgstr "Iestatīt transportu uz"
 
-#: filter/filteractions/filteractionsettransport.cpp:152
+#: filter/filteractions/filteractionsettransport.cpp:153
 #, kde-format
 msgid "Mail transport not defined."
 msgstr "Pasta transports nav definēts."
