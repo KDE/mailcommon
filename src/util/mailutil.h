@@ -12,7 +12,7 @@
 #include <Akonadi/Collection>
 #include <QStringList>
 
-class OrgKdeAkonadiPOP3SettingsInterface;
+class MAILCOMMON_EXPORT OrgKdeAkonadiPOP3SettingsInterface;
 
 namespace Akonadi
 {

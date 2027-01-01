@@ -37,6 +37,13 @@ set(libmailcommon_SRCS
 
 macro(add_resource_iface _kcfgFile _ifaceName _className)
     kcfg_generate_dbus_interface(${CMAKE_CURRENT_SOURCE_DIR}/${_kcfgFile} ${_ifaceName})
+    # mailutil.h declares the generated class with MAILCOMMON_EXPORT
+    set_source_files_properties(
+        ${CMAKE_CURRENT_BINARY_DIR}/${_ifaceName}.xml
+        PROPERTIES
+            INCLUDE
+                mailcommon/mailutil.h
+    )
     qt_add_dbus_interface(libmailcommon_SRCS
       ${CMAKE_CURRENT_BINARY_DIR}/${_ifaceName}.xml ${_className}
     )
