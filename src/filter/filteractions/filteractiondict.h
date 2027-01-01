@@ -61,18 +61,18 @@ struct FilterActionDesc {
  * \author Marc Mutz <mutz@kde.org>, based on work by Stefan Taferner <taferner@kde.org>
  * \sa FilterAction FilterActionDesc MailFilter
  */
-class FilterActionDict : public QMultiHash<QString, FilterActionDesc *>
+class MAILCOMMON_EXPORT FilterActionDict : public QMultiHash<QString, FilterActionDesc *>
 {
 public:
     /*!
      * Creates the filter action dictionary.
      */
-    MAILCOMMON_EXPORT FilterActionDict();
+    FilterActionDict();
 
     /*!
      * Destroys the filter action dictionary.
      */
-    MAILCOMMON_EXPORT virtual ~FilterActionDict();
+    virtual ~FilterActionDict();
 
     /*!
      * Overloaded member function, provided for convenience. Thin
@@ -83,13 +83,13 @@ public:
      * instance of the action internally and deletes it again after
      * querying it for name and label.
      */
-    MAILCOMMON_EXPORT void insert(FilterActionNewFunc aNewFunc);
+    void insert(FilterActionNewFunc aNewFunc);
 
     /*!
      * Provides read-only access to a list of all known filter
      * actions.
      */
-    MAILCOMMON_EXPORT const QList<FilterActionDesc *> &list() const;
+    const QList<FilterActionDesc *> &list() const;
 
 protected:
     /*!
